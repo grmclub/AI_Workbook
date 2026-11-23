@@ -367,6 +367,32 @@ Your ability to communicate value, present ideas and negotiate professionally ca
 These skills are useful when discussing salaries, pitching projects, handling clients or securing better business opportunities.
 Try this: Learn to present evidence, understand the other person's needs and communicate your value confidently.
 -------------------------------------------------
+## 6 things to do when chatgpt gives you a bad answer
+
+1. When it gives you Wikipedia fluff:
+"That's a 3/10 answer. Too generic. I could Google that. Give me the 9/10 version: specific, with numbers, with examples from real people making money with phone-only, and tell me what 99% miss."
+Forces it out of textbook mode.
+
+2. When it sounds like a motivational poster:
+"Remove all fluff words: delve, unlock, tapestry, realm, elevate, game-changer, leverage. Remove em dashes —. Rewrite like you're texting your best friend at 11pm who is broke and needs $50 in 48hrs. Max 150 words. No motivation, only steps."
+Instantly kills AI slop.
+
+3. When it gives you theory, not steps:
+"Don't tell me WHAT to do. Tell me HOW to do it in next 10 mins on my phone. Exact app to open, exact words to type, exact button to click. If you can't tell me the next 10-min action, your answer is useless."
+This turns theory into execution.
+
+4. MY DAILY ONE - When it's being too nice and agreeing with your bad idea:
+"Stop being a yes-man. Act as my brutal mentor who built 3 businesses to $10k/mo. If my idea is stupid, say it's stupid and tell me why it will fail in 30 days. Then tell me what simpler idea would make me $100 faster. Don't be nice. Be honest. I pay you with my time."
+I use this daily. It saves me 3 months of building the wrong thing.
+
+5. When it gives you a long essay you won't read:
+"You gave me 500 words I won't use. Give me 5 bullets: What to do, what to ignore, what to do in next 10 mins, what mistake will kill this, and 1 brutal truth. If you give me more than 5 bullets, you failed."
+Forces clarity. Less is more.
+
+6. When it still doesn't get it after 2 tries:
+"You're not getting my goal. My REAL goal is [e.g. first $100 in 7 days with phone-only, 2hrs/day]. My constraint is [e.g. no followers, no laptop, $0 budget]. My skill is [e.g. writing]. Forget my last question. What's the shortest path to my REAL goal? Ignore everything else."
+Resets the whole conversation. 90% of bad answers happen because ChatGPT forgot your real goal.
+
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
