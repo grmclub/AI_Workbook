@@ -238,8 +238,57 @@ Copy paste these 19 prompts👇
 19. Reduce the time spent on a recurring task
 "I repeat [task] [frequency], and it takes [time]. Here is my current process: [numbered steps]. Tools I already have: [list]. Identify unnecessary steps, work I can batch, reusable templates, and possible automation opportunities. Rank changes by likely effort and benefit, labeling estimates. Give me one improvement to try this week, its setup steps, and a simple way to measure time saved."
 
-
 -------------------------------------------------
+**I ASKED CHATGPT HOW THE TOP 1% SPEND THEIR FIRST HOUR OF THE DAY**
+I used to start my day like this: Phone. Scroll. Panic. React.
+By 9am, I was already tired. And I had done NOTHING.
+Then I asked ChatGPT: "How do the top 1% spend their first hour? Don't give me motivation. Give me their exact routine."
+
+It gave me a routine. I tried it for 7 days. My output doubled. My stress dropped.
+Here is the routine:
+
+**THE TOP 1% FIRST HOUR (No phone for 60 mins)**
+
+**MINUTE 0-5: DECIDE, DON'T SCROLL**
+Top 1% don't check their phone first. They decide their day first.
+> Prompt to use: "Based on my goal: [Your goal], what are my top 3 tasks today? Give me: 1 money task, 1 growth task, 1 personal task. No more than 3. If I do these 3, my day is a win."
+I write my 3 tasks on paper. Before I touch my phone.
+
+**MINUTE 5-20: MIND, NOT NEWS**
+Top 1% don't read news. They read their mind.
+> Prompt to use: "Give me a 5-minute morning reflection: 1) What am I grateful for, 2) What is my #1 bottleneck today, 3) What is my #1 move to fix it. Make it 3 questions I can answer in 5 mins. No journaling for 30 mins."
+I answer in 5 lines. Not 5 pages.
+
+**MINUTE 20-40: DEEP WORK, NOT BUSY WORK**
+Top 1% do their hardest task FIRST. Not emails. Not DMs. Not admin.
+> Prompt to use: "My hardest task today is [Task]. Break it into 3 steps I can do in 20 minutes. Give me a timer plan: Step 1 (7 mins), Step 2 (7 mins), Step 3 (6 mins). No distractions. If I get stuck, tell me what to do."
+My hardest task was writing my sales post. I did it in 20 mins. Before 8am. Rest of day felt easy.
+
+**MINUTE 40-55: INPUT, NOT NOISE**
+Top 1% don't consume random content. They consume 1 piece of targeted input.
+> Prompt to use: "Teach me 1 thing about [Topic] that will make me better today. Give me: 1 concept, 1 example, 1 action. Keep it under 150 words. No 10 tips. Just 1."
+One idea. One action. Not 20 videos.
+
+**MINUTE 55-60: PLAN THE NEXT HOUR**
+Top 1% don't end the hour and wonder what's next. They plan the next hour.
+> Prompt to use: "My next hour is [What you have to do]. Give me: What to do first, What to ignore, What to say NO to. Make it 3 lines. Make me dangerous in the next hour."
+
+**WHAT THE TOP 1% DON'T DO IN THE FIRST HOUR:**
+Don't check Instagram.
+Don't check emails.
+Don't check news.
+Don't react to other people's priorities.
+Your first hour is YOURS. If you give it to your phone, you give your day away.
+**MY 60-MINUTE SYSTEM:**
+5 mins: 3 tasks
+15 mins: Reflection
+20 mins: Deep work
+15 mins: 1 input
+5 mins: Plan next hour
+No phone. No scroll. No panic.
+Try it for 1 day. Just 1 day. See how different your day feels.
+
+
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
