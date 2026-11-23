@@ -1,0 +1,17 @@
+
+
+-------------------------------------------------
+
+1:
+"Design a premium data-driven infographic about [SUBJECT]. Title: "[TITLE]". Visualize these 3-5 data points: [DATA 1: 75% of... , DATA 2: ...]. Use [CHART TYPES: pie chart, bar graph, donut chart, big numbers]. Style: Corporate minimal, [BRAND COLORS], lots of white space, bold sans-serif typography (Montserrat/Inter), icons in line-art style. Layout: Z-pattern reading flow. Include source footer: [SOURCE]. Aspect ratio 16:9, infographic poster quality.
+
+2:
+"Design a step-by-step process infographic showing [PROCESS NAME] in [NUMBER] steps. Layout: Vertical flow with connected arrows/circles from top to bottom. Each step has: [NUMBER] + Icon + Title + 1-sentence description. Style: Isometric 3D icons, modern tech style, gradient background from [COLOR 1] to [COLOR 2], clean shadows. Make it look like a timeline roadmap. Highly legible, instructional design style.
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+
+
