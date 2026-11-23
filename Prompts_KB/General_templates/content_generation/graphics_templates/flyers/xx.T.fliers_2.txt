@@ -478,7 +478,6 @@ Create a packaging concept for [PRODUCT TYPE] called "[BRAND NAME]." Show one fr
 15. High-impact YouTube thumbnail
 Create a 1280 × 720 YouTube thumbnail for a video about [TOPIC]. Place my uploaded portrait on the right, keeping my face recognizable. On the left, set "[THREE-TO-FIVE-WORD HEADLINE]" in very large bold lettering. Add one visual showing [SPECIFIC RESULT OR OBJECT], with a simple background and strong light-dark contrast. Use [TWO BRAND COLORS]. Keep essential details away from the bottom-right timestamp area and make the headline readable at a small preview size.
 
-
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
