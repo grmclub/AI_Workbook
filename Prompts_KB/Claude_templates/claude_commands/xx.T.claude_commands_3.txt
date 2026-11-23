@@ -85,6 +85,51 @@ Claude Commands 61–70: Advanced Mastery
     Self-critique your own answer and improve it
     Turn any vague request into a perfect structured prompt.
 -------------------------------------------------
+## Are you paying for Claude Pro but only using it to chat?
+Here are 9 powerful Claude features you're missing out on 👇
+
+1/ Build Software Without Coding Everything Yourself
+Claude Code is included with Pro.
+It can write, debug, and improve code, work across project files, and help build entire applications.
+And you can use it directly from your terminal, VS Code, or desktop.
+
+2/ Give Claude Your To-Do List
+Claude Cowork can handle more than simple questions.
+Give it a multi-step task involving research, documents, or file organization, and it can work through the steps for you.
+Think of it as an AI assistant that actually gets work done.
+
+3/ Stop Explaining Yourself Repeatedly
+Claude Pro gives you unlimited Projects.
+Upload your documents, add custom instructions, and keep related conversations together.
+Claude can use that shared context whenever you return to the project.
+
+4/ Turn Claude Into a Research Team
+Instead of searching through dozens of websites yourself, use Claude's Research feature.
+It investigates multiple sources, connects the findings, and produces a structured report with citations.
+Useful for market research, competitors, and complicated topics.
+
+5/ Create Real Files From a Prompt
+Claude doesn't have to stop at giving you instructions.
+Ask it to build an Excel spreadsheet, PowerPoint presentation, Word document, or PDF.
+It can generate downloadable files and run code to analyze your data.
+No manual formatting required for many common tasks.
+
+6/ Connect Your Favorite Work Apps
+Stop copying information between tools.
+Claude can work with supported Google Workspace and Microsoft 365 integrations.
+Use connected documents, emails, and files as context for research, summaries, and other tasks.
+Your existing work becomes part of the conversation.
+
+7/ Switch AI Models for Different Tasks
+One AI model isn't always the best choice.
+Claude Pro gives you access to additional models, including Sonnet and Opus options.
+Choose a faster model for everyday work or a more capable model for complex challenges.
+
+8/ Give Claude a Memory
+Tired of repeating your preferences and project details?
+Claude's memory can carry useful context between conversations.
+It can remember relevant information about your work so you don't have to start from scratch every time.
+
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
