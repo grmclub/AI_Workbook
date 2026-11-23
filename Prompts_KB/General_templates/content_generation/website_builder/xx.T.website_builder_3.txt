@@ -464,6 +464,35 @@ PROMPT:
 Act as an elite website copywriter and brand strategist. Write the complete website copy for my [type of business] targeting [audience]. Create a powerful homepage headline, compelling About section, persuasive service descriptions, useful FAQs, and irresistible calls-to-action. Keep the tone natural, confident, and human. Make every word serve a purpose and use placeholders wherever real business details are needed.
 
 -------------------------------------------------
+🚨 Paste Your Website Url Into Chatgpt And Unlock These 8 Insane AI Upgrades! 👇
+
+1/ The Brutal Website Roast
+"Act as a ruthless conversion expert. Visit [URL] and tell me 10 reasons why visitors wouldn’t buy from me. Be brutally specific, quote the weak copy and show me exactly how to fix each problem."
+
+2/ The $100K Website Makeover
+"Act as a world-class web designer. Analyse [URL] and redesign my homepage as if I paid a premium agency $100,000. Give me a complete visual direction, improved copy, page structure and a working prototype I can preview."
+
+3/ The Secret Competitor Spy
+"Find my 5 biggest online competitors using [URL] as context. Analyse their positioning, offers, pricing where public, and customer journeys. Reveal 5 opportunities I can exploit to stand out."
+
+4/ The 5-Second Stranger Test
+"Pretend you know nothing about my business. Open [URL] and evaluate the first 5 seconds of my homepage. What do I sell? Who is it for? Why should anyone care? Rewrite anything that fails to communicate instantly."
+
+5/ The Hidden Revenue Detector
+"Analyse every accessible page on [URL]. Find 10 missed opportunities to generate more revenue through upsells, better offers, lead capture, pricing presentation and follow-up automation. Rank them by potential impact."
+
+6/ The AI Salesperson Builder
+"Study my products, services and FAQs on [URL]. Design an AI sales assistant that qualifies visitors, answers objections, recommends the right offer and helps book appointments. Give me its conversation script, knowledge base and automation workflow."
+
+7/ The 30-Day Traffic Machine
+"Analyse [URL], identify my ideal customers and create a 30-day traffic strategy using SEO, social media and content marketing. Give me 30 specific content ideas, hooks, keywords and calls to action linked to my offers."
+
+8/ The One-Prompt Website Rebuild
+"Use [URL] as the reference for my business, branding and services. Build a complete, mobile-responsive website with a compelling homepage, service pages, testimonials section, lead capture and clear calls to action. Generate working code and a preview I can test."
+
+🔥 BONUS PROMPT:
+"Now act as my growth consultant. Combine everything you’ve discovered into a prioritised 7-day action plan. Tell me what to change first, why it matters and how to implement it."
+
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
