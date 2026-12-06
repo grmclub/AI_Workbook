@@ -1,6 +1,71 @@
 
 https://www.facebook.com/aniksingalcom
 
+
+-------------------------------------------------------------
+## 12 free Stanford University lectures to understand how modern AI really works:👇👇
+
+The fact that Stanford just puts these lectures online for free is amazing. You don't need a six-figure salary to learn the deep technical foundations of AI. The only barrier is your own willingness to watch and take notes.
+
+1. Transformers
+https://youtu.be/114i2Kz-LZA
+Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 1 - Transformers
+
+2. Large Language Models
+https://youtu.be/GaIeu3npx04
+Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 2 - Large Language Models
+
+3. LLM Training
+https://youtu.be/S3bCDcJhz4s
+Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 3 - LLM training
+
+4. Reinforcement Learning with LLMs
+https://youtu.be/3Vaj0Oka_t4
+Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 4 - Reinforcement Learning with LLMs
+
+5. LLM Systems
+https://youtu.be/25KIyaeI_Fg
+Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 5 - LLM Systems
+
+6. AI Agents
+https://youtu.be/nU2a2lm6vDE
+Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 6 - AI Agents
+
+7. LLM Evaluation
+https://youtu.be/uoSynlTDyMs
+Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 7 - LLM Evaluation
+
+8. Overview and Tokenisation
+https://youtu.be/JuoVZkPBiKk
+Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 1: Overview, Tokenization
+
+9. GPUs and TPUs
+https://youtu.be/izZba4UA7iY
+Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 5: GPUs, TPUs
+
+10. Scaling Laws
+https://youtu.be/Q15rhEWZPQ4
+Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 9: Scaling Laws
+
+11. Inference
+https://youtu.be/EfM546A79aM
+Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 10: Inference
+
+12. Data Processing and Mixing
+https://youtu.be/5sxHosTLPF8
+Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 14: Data
+
+Official course websites:
+https://cme295.stanford.edu/
+https://cs336.stanford.edu/
+The lectures are free to watch. However, some require prior knowledge of mathematics, programming and machine learning.
+
+For more learning opportunities:
+https://www.youtube.com/@DrBashExplains
+
+https://cme295.stanford.edu/
+CME 295 - Transformers & Large Language Models | CME 295 - Transformers & Large Language Models
+
 -------------------------------------------------------------
 1.Artificial Intelligence (CS221)
 Search, logic, planning, and decision-making, the building blocks of intelligent systems.
@@ -94,9 +159,6 @@ The Science and Implications of Generative AI - Class 4
 Understand the core concepts behind generative AI and how these systems produce results.
 Link: https://generative-ai-course.hks.harvard.edu/1-how-genai-works/class-1
 The Science and Implications of Generative AI - Class 1
-
-
-
 
 -------------------------------------------------------------
 RIP PAID COURSES!
