@@ -123,24 +123,107 @@ You type 4 short codes into one chat, in this order.
 It pulls out the 20% of the topic that gets you 80% of the results, so you only study what matters.
 Go to: open ChatGPT → new chat
 Type: "/80-20 [what you want to learn]"
-Comment the first thing you'd use it on.￼
+Comment the first thing you'd use it on.
 
 2/ Then /ELI5
 It explains the whole topic so simply that a five-year-old could understand it.
 Type: "/ELI5" in the same chat.
-If you never got it in school, this is where you start getting it.￼
+If you never got it in school, this is where you start getting it.
 
 3/ Then /Socrates
 ChatGPT stops giving you answers. It teaches you with questions instead, like a real tutor.
 Type: "/Socrates" in the same chat.
-You do the thinking. It only asks.￼
+You do the thinking. It only asks.
 
 4/ Finish With /quizme
 It quizzes you one question at a time until you actually know the topic.
 Type: "/quizme" in the same chat.
-Comment how many you got right on the first try.￼
+Comment how many you got right on the first try.
+
+-------------------------------------------------
+Claude can now teach you any skill in 30 days like a private tutor.
+Here are 7 prompts 👇🏽👇🏽
+
+1. HOW THE 30 DAYS WORK
+Link: claude.ai
+A good tutor asks you questions, checks what you understood and changes the lesson when you are stuck. Claude can do all three if you tell it to, and the free plan is enough for every prompt below.
+Open one chat, run the 7 prompts in order and keep using the same chat for all 30 days so it remembers your level and your mistakes. Replace every [bracket] with your own details. Work 30 minutes a day, because short daily sessions beat one long weekend.
+Claude can still get a fact wrong, so check anything important, like medical, legal or safety details, with an official source or a qualified teacher.
+
+2. PROMPT 1: FIND OUT WHERE YOU REALLY START
+Skipping this step is why people repeat things they already know or jump to lessons they aren't ready for. Let Claude test you before it teaches you anything.
+Prompt:
+I want to learn [skill] in 30 days. Before you build any plan, ask me 10 questions one at a time to find my real level, starting easy and getting harder depending on my answers. After the last question tell me my level in plain words, the 3 things I already know well, the 3 biggest gaps and what I should be able to do by day 30 if I follow your plan.
+
+3. PROMPT 2: BUILD YOUR 30-DAY PLAN
+A plan with one small goal per day is easier to follow than a long list of topics. Ask for the plan after the level test so it fits you and not a generic beginner.
+Prompt:
+Using my level from the test, build a 30-day plan to learn [skill] with [number] minutes a day. Group it into 4 weeks, give each week one goal, and for every day give one small task, the exact thing to practice and how I will know I did it right. Put a review on days 7, 14 and 21 and a final test on day 30. Use only free resources and tell me the best free one to use each week.
+
+4. PROMPT 3: TODAY'S LESSON, TAUGHT BY QUESTIONS
+Reading a lesson feels like learning, but answering questions is what makes it stick. Use this prompt at the start of every session and only change the day number.
+Prompt:
+Today is day [number] of my plan to learn [skill]. Teach me today's topic one small step at a time. After each step ask me one question and wait for my answer before you continue. If I get it wrong, don't just give me the answer: explain the idea a different way and ask again. At the end give me a 5-minute practice task and a summary of what I learned in 3 sentences.
+
+5. PROMPT 4: QUIZ ME ON WHAT I FORGOT
+You forget most of a lesson within days unless you pull it back out of your memory. A short quiz at the start of each session is the cheapest way to keep what you learned.
+Prompt:
+Quiz me on what I've learned so far in [skill], using the last 5 days of our chat. Ask 8 questions one at a time, mixing easy ones with harder ones, and don't tell me if I'm right until I answer. At the end list the topics I got wrong or hesitated on, explain each one again in simpler words and tell me which of them I should review again in 3 days.
+
+6. PROMPT 5: WHEN YOU'RE STUCK, EXPLAIN IT DIFFERENTLY
+Everyone gets stuck on one idea, and the usual fix is to hear it in different words. Tell Claude exactly where you lost it and let it try other angles until one works.
+Prompt:
+I'm stuck on [the exact idea or step] in [skill]. Explain it 3 different ways: first with a simple everyday analogy, then with a worked example showing every step, then in 2 plain sentences without any jargon. After each one ask me if it made sense. If it still doesn't, ask me what part confuses me and try again from there.
+
+7. PROMPT 6: BUILD ONE REAL PROJECT
+You don't know a skill until you've used it to make something. Pick a project around week 3 that you could show to another person, even if it's small.
+Prompt:
+I've been learning [skill] for [number] days and I'm at [your level] level. Suggest 3 small real projects I can finish in 5 days that prove I can do this, from easiest to hardest. For the one I choose, break it into daily steps, tell me what I should do myself before asking you for help and review my work at the end with specific feedback on what is good and what to fix.
+
+8. PROMPT 7: REVIEW DAY 30 AND PLAN WHAT'S NEXT
+Thirty days is a strong start, not the finish. End the month by checking what you can really do and choosing the next 30 days on purpose.
+Prompt:
+It's day 30 of learning [skill]. Look back over our whole chat and give me an honest review: what I can do now that I couldn't on day 1, the 3 weakest areas, and the one mistake I keep repeating. Then build the next 30-day plan, suggest one way to use this skill for a real person or job and write 3 sentences I can put on my profile or CV to describe what I can do, without exaggerating.
+
+9. YOUR TURN
+You don't need to follow all 30 days perfectly. Start with the level test today and reply with one letter for the skill you're learning first:
+A) A language
+B) A work skill like Excel, writing or design
+C) Something creative like music, drawing or video
+Save this so you have it when you need it 👇🏽
+
+-------------------------------------------------
+🚨 LEARN ANYTHING FASTER WITH CLAUDE.
+Claude makes learning anything easier and faster. Here are 5 prompts to try: 👇
+
+1. Learning Mode Activation
+"Act as a learning acceleration expert trained in spaced repetition, active recall, and deliberate practice. From now on, whenever I share a subject I want to master, build me a complete learning system — not a reading list, a retention machine. What I want to learn is: [insert]. My timeline is: [insert]."
+
+2. Active Reading Protocol
+"Build my complete active reading system. What I want to read: [list books or topics]. Weekly time: [X hours]. Current method: [describe]. Main challenge: [retention/focus/finishing]. Give me the active reading protocol, marginalia method, chapter summary habit, spaced repetition schedule, and how to apply knowledge within 48 hours."
+
+3. Learning Sprint Designer
+"Design my learning sprint for [subject/skill] over the next [X weeks]. Where I am now: [current level]. Where I want to be: [target level]. Time per week: [X hours]. Give me weekly milestones, daily learning blocks, the one resource to prioritize above all others, the project that proves I've learned it, and the accountability check-in."
+
+4. Teach-Back System
+"Build my teach-back system for everything I learn. Subject I'm currently studying: [insert]. Give me the Feynman technique applied to my subject, the format for teaching it back in writing, how to identify gaps in my understanding before I think I have them, and a weekly 'explain it to a beginner' practice."
+
+5. Retention Architecture
+"Build my complete retention architecture. What I need to retain: [subject]. Timeline to use it: [X weeks/months]. Give me my spaced repetition schedule, the note-taking system that makes knowledge stick long-term, the weekly review ritual, how to connect new knowledge to things I already know, and the one habit that separates people who retain everything from people who forget immediately."
 
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+
+
+
+
+
 
