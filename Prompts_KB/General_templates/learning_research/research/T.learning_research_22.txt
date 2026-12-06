@@ -212,5 +212,46 @@ Source rules to paste alongside every prompt:
 17. Audit every claim and citation
 "Audit this draft against the supplied papers: [paste draft]. Break substantive sentences into checkable claims. Return claim, cited paper ID, exact supporting location, verdict—supported, partly supported, unsupported, contradicted, or inaccessible—and a proposed correction. Check quotations, statistics, causal language, and whether citations support the whole sentence. Then match in-text citations to references and format confirmed metadata in [citation style]. If browsing is available, verify bibliographic details against publisher or DOI records; otherwise mark external verification pending."
 -------------------------------------------------
+BREAKING: ChatGPT can research any topic for you in seconds. For Free.
+Here are the prompts that you should try:
+
+1. Deep Research Mode
+Act as a Stanford PhD researcher. Research [Insert Topic] from first principles instead of surface-level information. Explain the fundamentals, latest developments, competing viewpoints, strongest evidence, practical applications, common misconceptions, and unresolved questions. Prioritize quality over quantity.
+
+2. Research Blueprint Builder
+Build a complete research blueprint for [Insert Topic]. Organize everything into fundamentals, advanced concepts, key debates, important studies, influential people, real-world applications, future trends, and knowledge gaps. Present it in the best learning order.
+
+3. Expert Consensus
+Research [Insert Topic] like a Stanford professor preparing a literature review. Separate facts from opinions, identify where experts agree and disagree, explain the evidence supporting each viewpoint, and conclude with the strongest evidence-based understanding.
+
+4. Research Accelerator
+Research [Insert Topic] as efficiently as possible. Extract only the highest-value information, eliminate repetition and filler, and produce a concise report that captures the ideas most worth knowing.
+
+5. Ultimate Research Mode
+Act as a Stanford PhD researcher, investigative journalist, and subject-matter expert. Research [Insert Topic] with academic rigor and practical clarity. Remove fluff, challenge assumptions, compare perspectives, highlight the strongest evidence, and deliver only insights that significantly improve understanding
+
+
+
 -------------------------------------------------
 -------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
