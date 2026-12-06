@@ -164,6 +164,58 @@ Create five fictional examples using reserved example.com addresses. Mix suspici
 Generate 20 fictional login events containing timestamps, usernames, source IP addresses, login outcomes, and MFA results. Include normal user mistakes alongside a potentially suspicious pattern. Explain the log fields, then ask me to build a timeline and identify unusual activity without revealing the intended pattern. Wait for my assessment before offering hints. Help me separate confirmed evidence from assumptions, identify additional checks that could clarify the incident, and recommend proportionate defensive actions. Finish by guiding me through writing a concise incident report suitable for a security team."
 
 -------------------------------------------------
+✋ STOP DOING EXCEL WORK MANUALLY!
+Claude can help you do in minutes what used to take hours. 10 copy-and-paste prompts 👇
+
+1/ TURN MESSY DATA INTO CLEAN SPREADSHEETS
+Stop fixing hundreds of rows by hand.
+Copy this prompt:
+"Clean this Excel file by removing duplicates, standardizing formatting, and identifying missing values. Preserve the original data, flag uncertain changes, and return a cleaned Excel file."
+
+2/ LET CLAUDE WRITE YOUR EXCEL FORMULAS
+No more searching for the right formula.
+Copy this prompt:
+"Analyze my spreadsheet and create Excel formulas for totals, averages, percentages, and other calculations. Show exactly where each formula belongs and explain how it works."
+
+3/ FIND HIDDEN INSIGHTS IN YOUR SALES DATA
+Your spreadsheet might be telling you something you're missing.
+Copy this prompt:
+"Analyze this Excel sales report. Identify best-selling products, revenue trends, declining categories, and growth opportunities. Give me five actionable insights supported by the data."
+
+4/ TURN BORING DATA INTO VISUAL DASHBOARDS
+Make your numbers easier to understand.
+Copy this prompt:
+"Turn this Excel dataset into a professional dashboard with charts, KPIs, and summary tables. Highlight important trends and comparisons. Make it visually clear and easy to update."
+
+5/ SPOT DIFFERENCES BETWEEN TWO EXCEL FILES
+Find changes without checking every row.
+Copy this prompt:
+"Compare these two Excel files. Identify added, removed, modified, and duplicate records using unique identifiers. Highlight every difference and create a separate comparison report."
+
+6/ BUILD PIVOT TABLES WITHOUT THE HEADACHE
+Turn thousands of rows into useful summaries.
+Copy this prompt:
+"Analyze this Excel dataset and recommend the most useful PivotTables. Group results by category, date, region, and performance. Provide PivotTable layouts and explain the key insights."
+
+7/ FIND OUT WHERE YOUR MONEY GOES
+See spending patterns you might be overlooking.
+Copy this prompt:
+"Analyze my monthly expenses in this Excel file. Categorize transactions, calculate spending totals, identify potential savings, and create a practical monthly budget summary."
+
+8/ CREATE MONTHLY REPORTS IN MINUTES
+Spend less time building reports.
+Copy this prompt:
+"Transform this raw Excel dataset into a monthly performance report. Calculate important metrics, compare results with previous months, and create charts and summary tables that can be updated."
+
+9/ FIND BROKEN FORMULAS BEFORE THEY COST YOU
+Catch spreadsheet mistakes that are easy to miss.
+Copy this prompt:
+"Audit this Excel workbook for broken formulas, incorrect calculations, inconsistent references, and data errors. Explain each issue, recommend fixes, and return a corrected version while preserving valid data."
+
+10/ PREDICT WHAT HAPPENS NEXT
+Turn historical numbers into a forward-looking plan.
+Copy this prompt:
+"Analyze the historical data in this Excel spreadsheet and forecast the next three months. Identify trends, seasonal patterns, and risks. Create a forecast table with assumptions and visual charts."
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
