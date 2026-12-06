@@ -144,7 +144,67 @@ Teaches Claude to build its own skills. Want Claude to always follow your rules?
 
 5. Retention Architecture "Build my complete retention architecture. What I need to retain: [subject]. Timeline to use it: [X weeks/months]. Give me my spaced repetition schedule, the note-taking system that makes knowledge stick long-term, the weekly review ritual, how to connect new knowledge to things I already know, and the one habit that separates people who retain everything from people who forget immediately.
 
+-------------------------------------------------
+🚨 BREAKING: Claude has a feature called Reading & Learning Mode. You can use it to learn anything faster than 99% of people.
+Here are 5 prompts to access it 👇
+
+1. Activating learning mode
+"Act as an accelerated learning expert specializing in spaced repetition, active recall, and deliberate practice. From now on, whenever I share a topic with you that I want to master, create a complete learning system: not a reading list, but a knowledge retention machine. What I want to learn is: [specify]. My deadline is: [specify]."
+
+2. Active Reading Protocol
+"Create my complete active reading system. What I want to read: [list of books or topics]. Weekly time: [X hours]. Current method: [describe]. Main difficulty: [retention/concentration/finishing the readings]. Give me an active reading protocol, a method for annotating in the margins, a chapter-by-chapter summary habit, a spaced repetition schedule, and a way to apply the knowledge in less than 48 hours."
+
+3. Learning Sprint Designer
+"Design my learning sprint for [topic/skill] over the next [X weeks]. My current level: [current level]. My goal: [desired level]. Weekly time: [X hours]. Give me weekly goals, daily learning blocks, the resource I should prioritize above all others, a project that demonstrates what I've learned, and a system for tracking my progress."
+
+4. Learning system through teaching
+"Create a system for teaching everything I learn. Topic I'm currently studying: [specify]. Apply the Feynman technique to my topic, give me a format for explaining it in writing, teach me how to spot gaps in my understanding before I'm aware of them, and set up a weekly practice for explaining it to a beginner."
+
+5. Knowledge Retention Architecture
+"Create my complete knowledge retention architecture. What I need to remember: [topic]. Deadline for using it: [X weeks/months]. Give me a spaced repetition schedule, a note-taking system that supports long-term knowledge retention, a weekly review routine, a way to connect new knowledge with what I already know, and the habit that sets people who remember everything apart from those who forget it immediately."
+
+-------------------------------------------------
+🚨 CLAUDE CHANGED MY LIFE After 3 years of using Claude, it has transformed my life.
+10 daily prompts that can do the same for you!
+
+1. The Daily Life Optimizer
+"Analyze my current daily routine: [insert routine]. Identify what's wasting my time, what's draining my energy, and redesign my day for maximum productivity and balance."
+
+2. The Personal AI Mentor
+"Act as my personal mentor with expertise in psychology, business, and personal development. Based on my goals [insert goals], tell me what I need to hear, not what I want to hear."
+
+3. The 10-Minute Learning Hack
+"Teach me [any topic] like I'm a beginner but want to reach an advanced level quickly. Use real-world examples, analogies, and practical exercises."
+
+4. The Decision-Making Machine
+"I'm struggling to decide [insert decision]. Analyze the options, hidden risks, opportunity costs, and long-term consequences. Help me make the smartest decision."
+
+5. The Overthinking Killer
+"I'm overthinking [insert situation]. Separate facts from assumptions, identify what I can control, and give me a clear action plan to move forward."
+
+6. The Deep Work Planner
+"Help me accomplish [specific goal] in the next 7 days. Break it into focused work sessions, eliminate distractions, and create a realistic execution strategy."
+
+7. The Communication Upgrade
+"Rewrite this message [paste message] to sound confident, clear, persuasive, and natural. Keep it human, remove unnecessary words, and make every sentence count."
+
+8. The Hidden Opportunity Finder
+"Analyze my skills, interests, and resources [insert details]. Identify 10 overlooked opportunities I could turn into income, projects, or valuable skills."
+
+9. The Mental Clarity Prompt
+"Ask me 10 thoughtful questions that reveal my biggest blind spots, limiting beliefs, and habits holding me back. Then help me create a practical improvement plan."
+
+
+10. The Future Self Simulator
+"Imagine I'm 5 years ahead, living the life I want [describe vision]. Reverse-engineer the habits, skills, decisions, and daily actions that would realistically get me there."
 
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
+-------------------------------------------------
+
+
+
+
+
+
