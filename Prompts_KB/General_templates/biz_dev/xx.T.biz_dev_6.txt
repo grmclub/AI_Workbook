@@ -311,6 +311,41 @@ Develop a realistic 90-day business growth strategy that includes weekly action 
         ◦ It can become a side hustle that helps you earn extra income. 
 
 -------------------------------------------------
+## I had 12 apps. Notion, Trello, Canva, Calendly, Google Sheets, WhatsApp, Instagram, TikTok...
+And my business was still a mess. I missed DMs. I forgot follow-ups. I lost sales.
+Apps don't fix chaos. SYSTEMS fix chaos.
+I asked Claude to build my system. 8 prompts. 1 afternoon. My business runs itself now.
+Here they are:
+
+PROMPT 1: THE BUSINESS AUTOPSY
+"Act as my COO. Audit my business: My business is [What you sell]. My tools are [List apps]. My daily tasks are [List tasks]. Tell me: What is messy, What is duplicated, What am I doing manually that should be automatic, What app should I DELETE. Give me a 1-page system, not 12 apps."
+
+PROMPT 2: THE DAILY SYSTEM
+"Build my daily system for my business [Business]. I have 2 hours a day. Split it: Morning: Money tasks (30 mins), Afternoon: Content (30 mins), Evening: Follow-up (30 mins), Admin (30 mins). For each block, give me: Exact tasks, What DONE looks like, What tool to use. No 'work on business.' Give me exact tasks."
+"Work on business" is not a task. "DM 5 leads" is a task.
+
+PROMPT 3: THE CLIENT SYSTEM
+"Build my client system from first DM to final delivery: Step 1: They comment / DM, Step 2: I send [Script], Step 3: They pay via [Method], Step 4: I deliver in [Time], Step 5: I ask for review. Give me copy-paste scripts for each step + a checklist I can follow every time. Make it so I never forget a client again."
+I lost 3 clients because I forgot to follow up. This system fixed it.
+
+PROMPT 4: THE CONTENT SYSTEM
+"Build my content system: My niche is [Niche]. My pillars are: Teach, Story, Proof, Offer. My time is 30 mins a day. Give me: Monday: Teach, Tuesday: Story, Wednesday: Proof, Thursday: Teach, Friday: Offer, Saturday: Personal, Sunday: Rest + Audit. For each day, give me Hook + Post type + CTA. Make it so I can batch 7 posts on Monday in 1 hour."
+
+PROMPT 5: THE MONEY SYSTEM
+"Build my money system: My offer is [Offer] for $[Price]. My goal is $[X]/month. Give me: How many sales do I need per week, How many leads do I need per day, What to track every Sunday (3 numbers only), What to do if I miss my number. Keep it to 1 page. I don't want a finance degree. I want a system."
+If you don't track 3 numbers, you don't have a business. You have a hobby.
+
+PROMPT 6: THE FOLLOW-UP SYSTEM
+"Write me a follow-up system: Someone shows interest but doesn't buy. Day 1: Send [Message], Day 3: Send [Message], Day 7: Send [Message]. For each day, give me exact copy-paste message. Make it warm, not pushy. Make it so 30% of 'maybes' become 'yes.'"
+80% of sales happen in follow-up. Most people never follow up. This prompt fixes that.
+
+PROMPT 7: THE WEEKLY REVIEW
+"Every Sunday, I will paste my week: [Sales, Content, Leads]. You will act as my COO and give me: What worked, What failed, What to fix next week, My top 3 tasks for Monday. Keep it to 1 page. Don't give me motivation. Give me decisions."
+I do this every Sunday. 10 minutes. My next week is always clear.
+
+PROMPT 8: THE AUTOMATION PLAN
+"Here is my system from above. What can I automate with Claude + free tools? What should I NEVER automate (keep human)? Give me: 3 things to automate (e.g. Content ideas, Follow-up reminders, Weekly report), How to automate each with Claude + [Tool: Google Sheets / Meta Business Suite / WhatsApp], What to keep manual."
+Automate the repetitive. Keep the human for the relationship.
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
