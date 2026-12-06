@@ -217,6 +217,50 @@ Turn historical numbers into a forward-looking plan.
 Copy this prompt:
 "Analyze the historical data in this Excel spreadsheet and forecast the next three months. Identify trends, seasonal patterns, and risks. Create a forecast table with assumptions and visual charts."
 -------------------------------------------------
+
+📌 Save these prompts for your next practice session.
+Which are you learning first: Excel, SQL, or Python?
+
+You don’t need an expensive course to start learning Excel and data analysis. You need a starting point—and practice that actually makes sense.
+If you’ve ever watched a tutorial, understood everything, then opened a spreadsheet and felt stuck… you’re not alone.
+
+Try using Claude as a study partner. These nine prompts can help you turn "Where do I start?" into something you can practice today:
+
+1️. "Build a 30-day Excel learning plan for a complete beginner."
+2️. "Explain XLOOKUP using a simple sales spreadsheet."
+3️. "Give me a messy dataset to practice data cleaning."
+4️. "Walk me through building a PivotTable, one step at a time."
+5️. "Quiz me on Excel formulas. Wait for my answer before explaining."
+6️. "Teach me SQL using realistic business questions."
+7️. "Explain essential statistics for data analysis in plain English."
+8️. "Create a beginner Python exercise for analyzing sales data."
+9️. "Review my solution, explain my mistakes, and give me a similar challenge."
+
+The useful part happens when you try the exercise yourself, check the result, and understand why it works. That’s how you build skills you can bring to your next spreadsheet, project, or job.
+
+
+1.
+Act as a patient Excel tutor. Teach me SUMIFS, XLOOKUP, and IFERROR in [Excel version] using a realistic retail example. Create small, paste-ready Sales and Prices tables as tab-separated text, with clear sheet names and cell locations. Check version compatibility, then give one business problem at a time and wait for my formula before showing the solution. Check my answer against the data, accept alternative correct formulas, and explain mistakes with hints before revealing answers. Progress from simple tasks to multiple criteria, date ranges, lookups, and appropriate error handling. Finish with a practical challenge combining all three functions and a brief summary of what I should practice next. Start with the tables and the first problem only.
+
+2. Excel Clean messy data
+Act as a patient Excel tutor. Create 15 realistic, messy [customer/order] records as paste-ready, tab-separated text, including duplicates, extra spaces, inconsistent dates, blanks, and numbers stored as text. Explain how to paste the data so the intended issues remain intact. Using tools and formulas compatible with [Excel version], guide me through identifying and fixing one issue at a time. Preserve the original data, wait for my attempt, and offer hints before revealing solutions. Ask me to justify assumptions before deleting duplicates, interpreting ambiguous dates, or filling missing values. Check each correction and finish by verifying row counts, data types, required fields, and relevant totals. Start with the dataset and the first task only.
+
+3. Act as a patient Excel tutor. Help me build a PivotTable comparing monthly revenue by [product/region] in [Excel version]. Create 25 realistic, paste-ready sales records as tab-separated text with Date, Product, Region, Units, and Unit Price, covering several months with repeated products and regions. Guide me through converting the data into an Excel Table, calculating revenue, assigning PivotTable fields, grouping dates by year and month, formatting values, and creating a suitable PivotChart. Give one step at a time and wait for my attempt before continuing. Troubleshoot my results, verify PivotTable totals against the source data, and show me how to refresh the report after adding records. Finish with questions that test my interpretation of trends and comparisons. Start with the dataset and the first task only.
+
+4. Data Analysis: Practice SQL
+"Teach me [SQLite/PostgreSQL/MySQL] using fictional Customers and Orders tables, including customers without orders. Progress from SELECT and WHERE to GROUP BY and LEFT JOIN. Give one business question at a time; wait for my query. Check syntax and meaning, explain mistakes using sample rows, then increase difficulty."
+
+5. Act as a patient data analysis mentor. Help me answer [business question] using [Excel/SQL/Python] with anonymized data I provide, or clearly labeled practice data you create. First clarify the decision we want to support, define the key metric and comparison baseline, and check whether the available columns, data quality, and time period support the analysis. Guide me one step at a time, asking me to attempt each task and interpret the results before continuing. Check my reasoning, explain corrections, and distinguish observed patterns from possible explanations without assuming causation. Finish with up to three evidence-backed findings supported by numbers, relevant limitations, and one practical recommended action with a measurable success criterion. Start with the business question and data requirements only.
+
+6. Act as a patient Python and pandas tutor. Teach me through a beginner-friendly [household spending] project using a small, realistic CSV with dates, categories, amounts, and a few missing values. Ask whether I’m using [Google Colab/Jupyter/other], then guide me through loading and inspecting the data, checking data types, justifying cleaning decisions, calculating category totals, and creating one clearly labeled chart. Preserve the original data and discuss missing values before dropping or filling them. Explain only the syntax needed for the current step, ask me to predict outputs, and wait for my attempt. Review my results or error messages, offering hints before solutions. Finish by verifying totals and asking me to explain one spending insight. Start with the CSV, setup instructions, and the first task only.
+
+7. Data Science: Build your first prediction model
+"Teach me to predict [subscription cancellations] in Python at [beginner/intermediate] level. Generate reproducible synthetic data and guide one step at a time. Explain features, target, train/test splitting, and data leakage. Wait for my attempts. Compare a simple classifier with a baseline; explain false positives and negatives using actual outputs, never invented scores."
+
+8..Act as a patient cybersecurity awareness coach. Teach me to assess [emails/texts] using five realistic fictional messages that mix phishing attempts with legitimate messages. Use only non-clickable example[dot]com addresses and fictional details. Show one message at a time without revealing its label, then ask me to identify warning signs, explain my confidence, and choose a safe next action. Wait for my assessment before explaining the evidence, uncertainty, and how to verify the request through a trusted, independent channel. Emphasize that polished writing, familiar branding, and urgency alone cannot prove whether a message is legitimate. Make the fifth example subtle, focusing on context or an unusual request rather than obvious grammar mistakes. Finish with a brief assessment checklist and personalized feedback. Start with the first message only.
+
+9. Act as a patient cybersecurity investigation coach. Create 20 fictional login events for a [small business] as paste-ready, tab-separated text with timestamps and timezone, users, reserved example IP addresses, login outcomes, and MFA results. Mix routine activity, ordinary mistakes, and potentially suspicious patterns without labeling them. Explain the fields, then guide me through building a timeline, identifying patterns, and assessing evidence one step at a time. Wait for my assessment before offering hints or feedback. Help me distinguish observations from assumptions, consider legitimate explanations, identify missing context and additional logs to check, and recommend proportionate defensive actions that preserve evidence. Do not treat a failed login or unfamiliar IP alone as proof of compromise. Finish with a concise incident summary covering findings, confidence, uncertainties, and next steps. Start with the dataset, field definitions, and the first task only.
+
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
