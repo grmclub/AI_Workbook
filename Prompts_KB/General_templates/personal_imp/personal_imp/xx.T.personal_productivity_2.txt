@@ -353,6 +353,43 @@ Pro Tips
 • Replace the [brackets] with your own details every time.
 
 -------------------------------------------------
+10 Claude Prompts That Feel Illegal To Use
+
+1. Reverse Engineer Any Competitor
+Prompt: "Break down the content, marketing, and offer strategy of [competitor]. Tell me what's actually driving their growth and give me a realistic plan to compete with them on a limited budget."
+
+2. Build Your Own Income Blueprint
+Prompt: "Create a personalized money-making roadmap based on my [niche/skill]. Give me 5 income streams ranked by effort vs return, with a clear path to $5k/month in 6 months or less."
+
+3. Predict Where Your Industry Is Heading
+Prompt: "Identify 5 major shifts coming to [industry] based on current trends and market signals. Tell me what to do right now to get ahead before everyone else catches on."
+
+4. Learn Any Skill Fast
+Prompt: "Teach me [skill] like I only have 24 hours to figure it out. Skip the basics and give me the highest-ROI methods, shortcuts, and ready-to-use templates."
+
+5. Beat the Algorithm
+Prompt: "Based on how [platform]'s algorithm works right now, build a content plan designed for maximum reach. Include 10 hook ideas, post formats, timing, and CTA angles that are actually working."
+
+6. Master Any Tool You Already Use
+Prompt: "Show me the most underrated and powerful features inside [software/tool]. Focus on automation shortcuts, hidden workflows, and anything that saves serious time."
+
+7. Negotiate Like a Pro
+Prompt: "Coach me on the psychology of negotiation for [situation]. Give me word-for-word scripts, leverage tactics, and the unwritten rules that close deals in my favor."
+
+8. Travel Better for Less
+Prompt: "Build a smart travel strategy that cuts my flight and hotel costs by at least 60%. Include the best booking windows, upgrade tricks, and loyalty program stacking methods."
+
+9. Stop Overpaying Online
+Prompt: "Help me beat dynamic pricing on [platform]. Give me timing strategies, settings to change, and practical hacks to consistently pay less than everyone else."
+
+10. Get Past the Resume Filter
+Prompt: "Rewrite my resume and cover letter for [target role]. Optimize for ATS filters, fix the structure, and make it the kind of application that actually gets a callback."
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+
+
+
