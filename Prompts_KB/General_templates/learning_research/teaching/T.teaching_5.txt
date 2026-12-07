@@ -466,8 +466,37 @@ Use this when you want to spark writing, problem-solving, prediction, investigat
 Prompt:
 "Create an intriguing visual about [topic/situation] for [subject] at [grade/level]. Include [key elements or clues] that encourage students to [predict/investigate/solve/explain/create]. Leave some information open to interpretation and do not provide answers."
 
-
 -------------------------------------------------
+## Turn sources into educational presentations
+
+1. TURN YOUR SOURCES INTO COMPLETE LESSONS
+“Transform my selected sources into a classroom-ready presentation on [TOPIC] for [AGE/GRADE/LEVEL]. Include learning objectives, an engaging introduction, clear explanations, relevant visuals, guided practice and comprehension checks. Organise the slides logically and ensure fidelity to the sources.”
+
+2. EXPLAIN COMPLEX CONCEPTS VISUALLY
+“Design a visually engaging presentation explaining [CONCEPT] for [AGE/GRADE/LEVEL] based on my selected sources. Break down complex ideas using accessible language, annotated diagrams, illustrations, analogies and concrete examples. Progress from simple to complex concepts while maintaining factual accuracy.”
+
+3. BRING STORIES TO LIFE
+“Convert the story in my selected sources into an illustrated presentation for [AGE/GRADE/LEVEL]. Dedicate each slide to a key event, maintaining consistent character appearances and settings. Preserve the original storyline and incorporate prediction questions, comprehension checks and a concluding discussion activity.”
+
+4. EXPLAIN PROCESSES STEP BY STEP
+“Develop a step-by-step instructional presentation on [PROCESS/SKILL] for [AGE/GRADE/LEVEL], drawing on my selected sources. Organise the process into clearly defined stages supported by concise instructions, annotated illustrations, diagrams and worked examples. Conclude with a practical application activity.”
+
+5. COMPARE AND CONTRAST KEY CONCEPTS
+“Create a comparative presentation exploring [CONCEPT A] and [CONCEPT B] for [AGE/GRADE/LEVEL]. Draw on my selected sources to highlight similarities, differences and relationships through comparison tables, Venn diagrams, relevant illustrations and concrete examples. Conclude with a comparison activity.”
+
+6. VISUALISE EVENTS IN CHRONOLOGICAL ORDER
+“Organise the information in my selected sources into a timeline-based presentation on [TOPIC] for [AGE/GRADE/LEVEL]. Present key events, dates and developments in chronological order using relevant illustrations and concise explanations. Highlight significant turning points and relationships between events.”
+
+7. TEACH THROUGH QUESTIONS AND ANSWERS
+“Structure a presentation on [TOPIC] for [AGE/GRADE/LEVEL] around a series of engaging questions and answers. Provide clear, source-supported explanations and relevant visuals. Progress from basic comprehension questions to those requiring analysis, application and critical thinking.”
+
+8. ENGAGE LEARNERS THROUGH INTERACTIVE ACTIVITIES
+“Build an activity-based presentation on [TOPIC] for [AGE/GRADE/LEVEL] grounded in my selected sources. Incorporate prediction questions, discussion prompts, collaborative tasks, problem-solving activities and comprehension checks. Provide clear instructions and meaningful visual support to encourage active participation.”
+
+9. SUMMARISE A TOPIC VISUALLY
+“Distil the information in my selected sources into a visually engaging summary presentation on [TOPIC] for [AGE/GRADE/LEVEL]. Highlight essential concepts, supporting facts and relevant examples through concise explanations, illustrations, diagrams and concept maps. Prioritise clarity, visual organisation and source accuracy.”
+
+
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
