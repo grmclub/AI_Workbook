@@ -249,6 +249,30 @@ These /words are shortcuts YOU create, not built-in ChatGPT commands. Save each 
 Save these 30 expansions once, then edit them to fit your work. Which /shortcut would you actually use first? 👇🏽
 
 -------------------------------------------------
+🚨 YOUR COWORKERS KNOW A CLAUDE TRICK YOU DON'T.
+Here are 7 office important prompts. 👇
+
+1. Inbox triage
+"Sort these emails into: reply today, delegate, ignore. Draft a 2-line reply for each 'reply today' one."
+
+2. Meeting → action
+"Turn these meeting notes into decisions, open questions, and action items with an owner and deadline."
+
+3. Brutal editor
+"Make this 40% shorter without losing meaning. Then show me the 3 weakest sentences and why."
+
+4. Devil's advocate
+"Here's my plan. Attack it like a skeptical senior exec. What breaks first?"
+
+5. Explain it to my boss
+"Rewrite this update for a non-technical manager in 5 bullets. Start with impact, not process."
+
+6. Data in seconds
+"Here's my data. Find the 3 most surprising patterns and tell me what to do about each."
+
+7. 60-second first draft
+"Write a first draft of [doc] for [audience]. Ask me 3 questions first if anything's unclear."
+
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
