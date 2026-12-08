@@ -26,6 +26,8 @@ Prompt:
 ----------
 Using my birth date [insert DOB], break down my 20xx Personal Year 3 roadmap into quarterly milestones, optimal launch windows, and risk periods.
 
+Using my birth date [insert DOB], build an interactive 20xx launch and retrograde planner where I can filter optimal launch windows, Mercury retrogrades, and eclipse risk periods by quarter.
+
 
 -------------------------------------------------
 I gave ChatGPT my birth date. Then I asked it 4 questions about my life. The last one made me think 😮
