@@ -22,6 +22,11 @@ Prompt:
 Prompt:
 "You are my inner genius mentor. Based on my date of birth [insert DOB], identify the unique talent or skill that sets me apart from 99% of people. Then give me a practical 3-step daily routine I can follow to unlock this genius and turn it into mastery and recognition in my lifetime."
 
+
+----------
+Using my birth date [insert DOB], break down my 20xx Personal Year 3 roadmap into quarterly milestones, optimal launch windows, and risk periods.
+
+
 -------------------------------------------------
 I gave ChatGPT my birth date. Then I asked it 4 questions about my life. The last one made me think 😮
 
