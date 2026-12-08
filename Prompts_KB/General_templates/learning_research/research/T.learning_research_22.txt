@@ -230,10 +230,59 @@ Research [Insert Topic] as efficiently as possible. Extract only the highest-val
 5. Ultimate Research Mode
 Act as a Stanford PhD researcher, investigative journalist, and subject-matter expert. Research [Insert Topic] with academic rigor and practical clarity. Remove fluff, challenge assumptions, compare perspectives, highlight the strongest evidence, and deliver only insights that significantly improve understanding
 
-
-
 -------------------------------------------------
+Claude can help you learn ANYTHING 10x faster!
+Steal these 8 powerful prompts and master any skill like a top student! 👇
+
+01 / Find Your Learning Gaps
+"Act as my personal tutor for [topic]. I want to be able to [specific outcome], and I currently know [background or experience]. Before teaching, ask me 5 diagnostic questions, one at a time, and wait for each answer. Include a basic knowledge check, an explanation question, and a practical problem so you can distinguish understanding from guessing. Based on my answers, identify the prerequisites I’m missing and the misunderstanding most likely to block my progress. Teach that point through a short explanation and one worked example, then give me a new problem to solve independently. Adjust your next lesson based on my response."
+
+02 / Build a Learning Plan That Fits Your Life
+"Create a practical learning plan for [skill] that helps me achieve [specific, measurable outcome] by [date]. I’m starting at [current level], have [minutes] per day on [available days], and can use [tools, materials, or budget]. First, check whether my goal fits the available time; if necessary, suggest a smaller achievable milestone. Organize the plan around the skills my outcome requires, in prerequisite order. Give each session a learning objective, a short practice task, and an observable completion check. Include weekly challenges without assistance, time to revisit mistakes, and a simple adjustment rule for missed sessions. Finish with today’s first task."
+
+03 / Understand a Difficult Concept Step by Step
+"Help me understand [specific concept]. The part that confuses me is [describe difficulty], and I’m already familiar with [related knowledge]. Start with a plain-language explanation using an example from [work, hobby, or everyday situation]. Connect the example to the actual concept and explain where the comparison breaks down. Introduce technical terms only when needed and define them immediately. Walk through one beginner-level example, explaining the purpose of each step. Then give me a similar problem with less guidance and wait for my attempt. If I struggle, identify the confusing step and explain it differently before moving forward."
+
+04 / Turn Your Notes Into an Interactive Study Session
+"Use the [notes, chapter, or transcript] below to help me prepare for [exam, presentation, or practical task]. Identify the central ideas, then quiz me with 8 questions covering recall, explanation, and application. Ask one question at a time and wait for my answer before revealing feedback. After each response, explain what is accurate, what needs correction, and which part of the material supports your feedback. If I answer correctly, ask a deeper follow-up; if I struggle, offer a hint before the answer. Revisit missed concepts later with a different question. Finish with a short review list based on my actual mistakes. Material: [paste text]."
+
+05 / Test Whether You Truly Understand Something
+"Help me check my understanding of [concept] by having me teach it back to you. First, ask for my explanation in everyday language and wait for my response. Evaluate its factual accuracy, logic, missing connections, and use of unexplained jargon. Quote the specific parts that reveal confusion and explain why they need work. Ask focused follow-up questions, one at a time, so I can improve my explanation myself. Then ask me to give an example, explain a situation where the concept does not apply, and use it in an unfamiliar scenario. Finish by identifying what I demonstrated clearly and what still needs practice."
+
+06 / Fix Mistakes and Stop Repeating Them
+"Act as a practice coach for [skill or problem type]. Here is the task: [paste task]. Here is my attempt: [paste work]. The expected result or assessment criteria are [insert if available]. Locate the earliest meaningful error rather than correcting only the final result. Explain whether it comes from a missing concept, a mistaken assumption, or an execution mistake, using evidence from my work. Give me one targeted hint and wait for my revised attempt before showing a full correction. Once I understand it, give me 3 short practice tasks that test the same weakness in different ways. End with a brief self-check I can use next time."
+
+07 / Build a Review System Around What You Forget
+"Use my material below to create a manageable review system for [topic or goal]. Write 12 flashcards, each testing one clear idea, with a mix of recall, explanation, and practical application. Include questions that distinguish commonly confused concepts. Present the questions separately from the answers so I can test myself without seeing the solutions. Suggest a starting review schedule for days 1, 3, 7, and 14 that fits [minutes] per session. Explain how to prioritize cards I miss and reduce time spent on cards I consistently answer correctly. Use only the supplied material, flag ambiguities, and avoid adding unsupported facts. Material: [paste notes]."
+
+08 / Learn Through a Project You Can Actually Finish
+"Help me learn [skill] by building [specific project or deliverable] for [real situation or audience]. My current experience is [level], my available tools are [tools], and my time limit is [duration]. Keep the project small enough to finish within those limits. Define the final deliverable and 3 observable success criteria, then divide the work into 4 milestones. Briefly outline the milestones, but give detailed instructions only for the first one. Wait for my work before continuing. At each stage, review my attempt against the criteria, explain the most useful improvement, and let me revise. Finish with a small independent variation that tests whether I can apply the skill without guidance."
 -------------------------------------------------
+🚨 BREAKING: ChatGPT has a feature called Research Mode.
+You can use it to research literally anything, in-depth, like a Stanford PhD professor.
+Here are 7 prompts to access it:
+
+1. Research Mode Activation
+"Act as a senior research professor trained at Stanford University known for conducting rigorous academic research. From now on, whenever I provide a research topic, approach it systematically by identifying key themes, core concepts, and important research questions. My research topic is: [insert topic].
+
+2. Research Scope Definition
+"Act as a professional academic researcher. Help me define the exact scope of my research topic [insert topic] by identifying subtopics, boundaries, and key research questions that must be answered."
+
+3. Knowledge Landscape Mapping
+"Act as a research analyst and map the full knowledge landscape of the topic [insert topic]. Identify major themes, subfields, foundational ideas, and emerging trends so I understand how the entire topic is structured."
+
+4. Deep Concept Exploration
+"Explain the core concepts related to [insert topic] in deep detail, ensuring each concept is clearly defined and logically connected to others so I gain structured understanding."
+
+5. Critical Thinking Evaluation
+"Critically evaluate the topic [insert topic] by identifying assumptions, logical weaknesses, unanswered questions, and areas requiring further investigation."
+
+6. Advanced Research Question Generator
+"Generate advanced research-level questions related to [insert topic] that push deeper thinking and encourage exploration beyond basic understanding."
+
+7. Research Report Builder
+"Create a complete research-style report on the topic [insert topic], structured with introduction, key findings, analysis, and conclusion so the information reads like professional academic work."
+
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
