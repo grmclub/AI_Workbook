@@ -1,0 +1,70 @@
+
+-------------------------------------------------
+ChatGPT and Claude can become your Facebook content machine.
+Research trends, write posts, and create visuals. Here's the 5-step system 👇
+
+1/
+🔗 Step 1: Connect Supenli to ChatGPT or Claude.
+Supenli is an AI content creation platform that turns your research, documents, notes, and articles into social media posts.
+→ Visit https://www.supenli.ai/connect
+→ Choose ChatGPT or Claude.
+→ Add Supenli through the plugin directory or as a custom connector.
+→ Sign in to your Supenli account.
+→ Authorize the connection.
+If you're asked for an MCP server URL, use:
+https://www.supenli.ai/mcp
+Once connected, you can access Supenli's content creation features directly from your AI conversation.
+The connector requires a paid Supenli plan and compatible ChatGPT or Claude access.
+
+2/
+🔍 Step 2: Discover trending content ideas.
+Enable web search in ChatGPT or Claude and enter this prompt:
+"Research 10 trending topics in [YOUR NICHE] from the past 30 days with strong Facebook engagement potential. Prioritize topics with long-term relevance, growing audience interest, and practical value. For each topic, provide the supporting evidence, target audience, content angle, relevant source links, and three potential post ideas. Rank them by estimated engagement potential without inventing engagement data."
+Choose the topics that address your audience's interests, problems, and questions.
+
+3/
+✍️ Step 3: Generate engaging Facebook posts.
+Share a few examples of your previous writing to help the AI understand your communication style. Then enter this prompt:
+"Use Supenli to save the verified research as a content source and generate 5 original Facebook posts based on the strongest topics. Give each post a compelling opening, a clear narrative, practical insights, and a natural ending. Match my personal writing style, use readable paragraphs, and avoid generic AI language, fabricated stories, unsupported claims, and engagement bait."
+You can also experiment with different content formats:
+① Educational posts
+② Step-by-step tutorials
+③ Storytelling posts
+④ Practical resource lists
+⑤ Interesting industry insights
+Your generated drafts will be available in your Supenli Library.
+
+4/
+🎨 Step 4: Create attention-grabbing visuals.
+Instead of publishing text-only posts, create relevant visuals that communicate the main idea.
+Enter this prompt:
+"Use Supenli to create a professional, visually engaging infographic for the strongest Facebook post. Highlight the most useful information using clear typography, minimal text, relevant illustrations, a consistent color palette, and a mobile-friendly layout. Use only verified information from the original research."
+You can also generate images, visual checklists, diagrams, and animated GIFs.
+Review every visual for spelling mistakes, inaccurate information, and readability before publishing.
+
+5/
+🚀 Step 5: Publish, measure and repeat.
+→ Log in to your Supenli account.
+→ Open your content Library.
+→ Select your generated Facebook posts.
+→ Review and edit the content.
+→ Download the accompanying visuals.
+→ Publish the finished content on Facebook.
+Supenli also supports direct publishing and scheduling for LinkedIn and X on eligible plans. Facebook posts can be prepared in Supenli and published manually.
+After publishing, track your content performance using Facebook Insights.
+Monitor:
+• Post reach and views
+• Reactions and comments
+• Number of shares
+• New followers
+• Performance across topics and formats
+Feed your actual performance data back into ChatGPT or Claude using this prompt:
+"Analyze my Facebook content performance using the attached data. Identify the topics, opening lines, content formats, and visual styles that generated the strongest engagement. Recommend 10 new original content ideas based on these patterns and suggest improvements for underperforming posts."
+Repeat the research, writing, visual creation, publishing, and analysis process to build a content strategy based on actual audience behavior.
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
