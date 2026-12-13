@@ -281,6 +281,42 @@ Prompt 9: The 7-Day Skill Accelerator
 For better results, use the same ChatGPT conversation throughout your learning journey. Upload relevant textbooks, lecture notes, study materials, or course outlines so ChatGPT can personalize its lessons around your learning objectives. Verify important information against reliable learning resources.
 
 -------------------------------------------------
+🚨 STOP STUDYING HARDER. START USING CHATGPT SMARTER.
+Turn ChatGPT into your personal AI tutor. Here are 9 prompts 👇
+
+1/
+Build your personal learning roadmap.
+Prompt 1: The 80/20 Learning Method
+"Act as an expert learning coach. I want to learn [TOPIC], and my current knowledge level is [LEVEL]. Identify the small set of fundamental concepts that will give me the strongest understanding of the subject. Prioritize them by importance and create a step-by-step learning roadmap with practical exercises and clear learning objectives."
+Prompt 2: Explain Anything Simply
+"Explain [COMPLEX TOPIC] as if I'm learning it for the first time. Break it into smaller concepts using simple language, everyday analogies, real-world examples, and step-by-step explanations. Explain any unfamiliar terms and ask me three short questions to check my understanding.
+
+2/
+Turn ChatGPT into an interactive personal tutor.
+Prompt 3: The Personal AI Tutor
+"Act as my personal tutor for [SUBJECT]. Start by assessing my current knowledge. Teach me one concept at a time using simple explanations, practical examples, and short exercises. Ask questions after each lesson, identify my weaknesses, and adapt your teaching style accordingly. Do not move to the next concept until I demonstrate sufficient understanding."
+Prompt 4: The Feynman Technique
+"Help me master [TOPIC] using the Feynman Technique. Ask me to explain the topic in my own words as if I were teaching a complete beginner. Analyze my explanation, identify knowledge gaps and misconceptions, explain the missing concepts simply, and ask me to explain it again until my explanation is clear and accurate."
+
+3/
+Remember what you learn for longer.
+Prompt 5: The Active Recall Trainer
+"Create 20 active recall questions about [TOPIC]. Ask me one question at a time without revealing the answer. Wait for my response, evaluate its accuracy, explain my mistakes, and provide the correct answer. Keep track of the questions I struggle with and test me on them again at the end."
+Prompt 6: The Spaced Repetition Planner
+"Create a 30-day spaced repetition study schedule for [SUBJECT]. I can study for [NUMBER] minutes every day. Divide the subject into manageable lessons and schedule reviews at increasing intervals. Include active recall exercises, flashcards, and weekly assessments. Prioritize topics I find difficult and adjust the review schedule based on my performance.
+
+4/
+Develop deeper understanding and test your knowledge.
+Prompt 7: The Knowledge Connector
+"Explain how [TOPIC] connects to other important concepts within [SUBJECT]. Show me the relationships between these concepts using simple analogies, practical examples, real-world applications, and a text-based concept map. Help me understand when, where, and how to apply this knowledge instead of simply memorizing it."
+Prompt 8: The Quiz Master
+"Act as an expert examiner for [TOPIC]. Create an interactive quiz containing beginner, intermediate, and advanced questions. Include multiple-choice, short-answer, and practical problem-solving questions. Ask one question at a time, score my answers, explain my mistakes, and provide a final performance report highlighting my strengths, weaknesses, and topics I should review.
+
+5/
+Make practical progress in any skill within 7 days.
+Prompt 9: The 7-Day Skill Accelerator
+"Act as an experienced instructor in [SKILL]. My current level is [LEVEL], and I can dedicate [NUMBER] hours per day to learning. Create an intensive but realistic 7-day learning plan with daily lessons, practical exercises, recommended learning resources, mini-projects, and measurable milestones. Focus on learning by doing rather than memorizing theory. Include a final project to assess my progress and recommend what I should learn next."
+For better results, use the same ChatGPT conversation throughout your learning journey. Upload relevant textbooks, lecture notes, study materials, or course outlines so ChatGPT can personalize its lessons around your learning objectives. Verify important information against reliable learning resources.
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
