@@ -1,0 +1,105 @@
+
+-------------------------------------------------
+Spend the next 30 days mastering AI video production.
+Build a portfolio and approach pȧying clients.
+
+1/ LEARN WHAT BUSINESSES ACTUALLY PAY FOR
+Don't just learn how to generate cinematic AI videos. Learn how to create videos that solve specific business problems.
+Here are six AI video services you can offer:
+• Product video ads for e-commerce brands.
+• Promotional videos for local businesses.
+• Short-form video content for social media.
+• Explainer videos for SaaS companies.
+• UGC-style video ads for online brands.
+• Product launch and brand storytelling videos.
+Start with one service and one industry.
+For example, you could specialize in creating 15-30 second product video ads for skincare brands using their existing product photographs.
+Businesses are paying for useful marketing assets, not simply your ability to use an AI tool.
+
+2/ MASTER THE RIGHT AI VIDEO TOOLS
+You don't need subscriptions to dozens of AI tools. Start by learning this production stack:
+➜ ChatGPT: Video concepts, scripts, storyboards and scene prompts.
+https://chatgpt.com
+➜ Google Flow: Cinematic video generation, scene creation and visual storytelling.
+https://labs.google/fx/tools/flow
+➜ Runway: Image-to-video generation, camera movement and visual effects.
+https://runwayml.com
+➜ Adobe Firefly: Image generation, video generation and creative assets.
+https://firefly.adobe.com
+➜ ElevenLabs: AI voiceovers and sound effects.
+https://elevenlabs.io
+➜ CapCut: Video editing, captions, transitions and final production.
+https://capcut.com
+Free learning resources:
+• https://academy.runwayml.com
+• https://www.capcut.com/resource
+• https://helpx.adobe.com/firefly
+Start with one video generator and one video editor. Check generation limits, subscription costs and commercial usage rights before accepting paid projects.
+Beyond AI tools, learn camera angles, lighting, composition, storytelling, sound design, advertising psychology and video editing.
+
+3/ LEARN THIS AI VIDEO PRODUCTION WORKFLOW
+STEP 1: Collect the business's product images, website, brand guidelines, target audience, marketing objective and product benefits.
+STEP 2: Upload the relevant information to ChatGPT and use this prompt:
+"Act as a commercial video creative director. Create a 30-second video advertisement for [product] targeting [audience]. Develop three creative concepts and recommend the strongest one. Then create a scene-by-scene storyboard containing visual descriptions, camera movements, lighting, voiceover, on-screen text, duration and CTA. Maintain brand consistency and avoid unsupported product claims."
+STEP 3: Generate or prepare a reference image for each scene using ChatGPT or Adobe Firefly. Use approved product images wherever accurate product representation matters.
+STEP 4: Animate each image individually using Google Flow or Runway.
+Example video prompt:
+"Slow cinematic camera orbit around the product, soft studio lighting, realistic reflections, subtle background movement, premium commercial photography aesthetic, smooth motion. Preserve the original product shape, packaging, colors and proportions."
+STEP 5: Generate the voiceover using ElevenLabs, if required.
+STEP 6: Import the clips into CapCut. Add voiceover, commercially licensed music, sound effects, captions, branding and CTA.
+STEP 7: Check product accuracy, visual consistency, spelling, audio quality and advertising claims before sending the video to the client for approval.
+Create separate versions in 9:16, 1:1 or 16:9 according to the client's publishing requirements.
+
+4/ BUILD A PORTFOLIO AND FIND PAYING CLIENTS
+You don't need existing clients to build your first portfolio.
+Create five sample projects:
+• A luxury perfume commercial.
+• A skincare product advertisement.
+• A restaurant promotional video.
+• A SaaS product explainer.
+• A fashion brand product launch video.
+Use fictional brands, your own products or authorized assets. Clearly label speculative projects as concept advertisements.
+Publish your portfolio on Behance, LinkedIn, Instagram or your own website.
+Where to find potential clients:
+• LinkedIn: E-commerce founders and marketing managers.
+• Instagram: Businesses with good products but weak video content.
+• Google Maps: Local businesses that could benefit from promotional videos.
+• Upwork and Fiverr: Businesses actively hiring video creators.
+• Marketing agencies: Offer AI video production as a white-label service.
+Research the business before contacting it. Identify a product or campaign that could benefit from a specific video concept.
+Use this outreach message:
+"Hi [Name], I came across [Brand] and noticed your [specific product]. I have an idea for a short cinematic product advertisement using AI-assisted video production and your existing product images. Would you be interested in seeing a sample concept?"
+Personalize every message instead of sending hundreds of identical pitches.
+
+5/ TURN YOUR SKILL INTO A VIDEO PRODUCTION BUSINESS
+Instead of charging based on the number of AI-generated clips, sell complete video deliverables.
+Here are some illustrative pricing packages you could test, not guaranteed market rates:
+➜ Starter Package: $100-$200
+• One 15-30 second promotional video.
+• Script and video production.
+• One revision.
+➜ Business Package: $400-$800
+• Four short-form marketing videos.
+• Creative concepts and scripts.
+• Editing, captions and sound design.
+• Two revision rounds per video.
+➜ Monthly Content Package: $1,000-$2,000
+• 8-12 short-form marketing videos.
+• Monthly creative planning.
+• Multiple advertising concepts.
+• Platform-specific video formats.
+Adjust your pricing according to production complexity, generation costs, editing time, licensing, revisions and client requirements.
+Follow this 30-day learning and execution plan:
+• Days 1-7: Learn AI video generation, prompting and camera movements.
+• Days 8-14: Master video editing, storytelling and advertising fundamentals.
+• Days 15-21: Produce five portfolio-quality sample videos.
+• Days 22-30: Publish your portfolio and contact 10 relevant potential clients every day.
+Before starting paid projects, agree on the deliverables, payment terms, revision limits, delivery schedule and usage rights.
+Once you have satisfied clients, offer monthly video production packages. Track your production expenses and time per project so that recurring revenue translates into actual profit.
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
