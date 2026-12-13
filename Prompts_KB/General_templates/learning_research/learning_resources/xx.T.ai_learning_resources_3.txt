@@ -699,6 +699,176 @@ Don't collect 50 courses.
 Collect skills.
 
 -------------------------------------------------
+
+
+50 websites to build your own university-level education.
+Accȩss lectures, textbooks and practical exercises.
+
+feynmanlectures.caltech.edu
+
+1/ Free learning resources from world-class universities
+These 50 resources include university courses, textbooks, interactive lessons, educational videos and research materials.
+Many are completely free, while some platforms offer limited free access and charge for certificates or premium features.
+① Harvard CS50
+Learn computer science, Python, web development, artificial intelligence and programming through Harvard's popular courses.
+🔗 https://cs50.harvard.edu
+② MIT OpenCourseWare
+Access university-level lecture notes, assignments, examinations and selected video lectures across thousands of MIT courses.
+🔗 https://ocw.mit.edu
+③ Stanford Online
+Explore free courses in computer science, engineering, healthcare, mathematics and other academic subjects.
+🔗 https://online.stanford.edu/free-courses
+④ Open Yale Courses
+Watch recorded university lectures and access reading materials covering philosophy, psychology, economics, history and more.
+🔗 https://oyc.yale.edu
+⑤ UC Berkeley Online
+Explore courses covering data science, entrepreneurship, programming, economics and professional development. Free access varies by course and platform.
+🔗 https://online.berkeley.edu
+⑥ Open Michigan
+Access openly available educational materials, teaching resources and academic content from the University of Michigan.
+🔗 https://open.umich.edu
+⑦ MIT Open Learning Library
+Study selected MIT courses independently with interactive learning materials, exercises and assessments.
+🔗 https://openlearninglibrary.mit.edu
+⑧ OpenLearn by The Open University
+Explore free courses covering business, education, technology, psychology, personal development and professional skills.
+🔗 https://www.open.edu/openlearn
+⑨ TU Delft OpenCourseWare
+Access university-level educational materials in engineering, architecture, technology, mathematics and sustainable development.
+🔗 https://ocw.tudelft.nl
+⑩ Harvard Free Online Courses
+Browse Harvard's dedicated collection of courses offering free learning options across technology, business, humanities and other disciplines.
+🔗 https://pll.harvard.edu/catalog/Free AI Guides
+
+2/ Free online courses, digital textbooks and educational libraries
+⑪ Coursera
+Explore courses from leading universities and companies, including Google, IBM and Microsoft. Most courses offer a free first-module preview, while selected courses provide full free access. Financial aid is also available for eligible learners.
+🔗 https://www.coursera.org
+⑫ edX
+Study subjects ranging from artificial intelligence to business management through courses offered by leading institutions. Many courses offer temporary free audit access, while verified certificates generally require payment.
+🔗 https://www.edx.org
+⑬ FutureLearn
+Explore online courses in healthcare, business, education, technology and personal development. Choose the free limited-access option where available.
+🔗 https://www.futurelearn.com
+⑭ Class Central
+A search engine for online education that helps you discover, compare and find free courses from universities and educational platforms worldwide.
+🔗 https://www.classcentral.com
+⑮ Saylor University (formerly Saylor Academy)
+Access free, self-paced courses in business administration, computer science, economics, communication and professional development.
+🔗 https://www.saylor.org
+⑯ OpenStax
+Access free, openly licensed textbooks covering mathematics, biology, physics, chemistry, economics and other academic subjects.
+🔗 https://openstax.org
+⑰ LibreTexts
+Explore an extensive digital library of open textbooks, interactive educational materials and academic resources across multiple disciplines.
+🔗 https://libretexts.org
+⑱ OER Commons
+Discover openly available textbooks, lesson plans, educational activities, course materials and teaching resources.
+🔗 https://www.oercommons.org
+⑲ MERLOT
+Explore a curated collection of educational resources, academic simulations, learning materials and teaching tools across different subjects.
+🔗 https://www.merlot.org
+⑳ Khan Academy
+Learn mathematics, science, economics, computing and other subjects through free instructional videos, practice exercises and personalized learning tools.
+🔗 https://www.khanacademy.org
+
+3/ Learn mathematics, problem-solving and physics
+㉑ Brilliant
+Develop mathematical reasoning, scientific thinking and computer science skills through interactive problem-solving exercises. Free users have daily learning limits.
+🔗 https://brilliant.org
+㉒ 3Blue1Brown
+Understand challenging mathematical concepts such as linear algebra, calculus, probability and neural networks through beautifully animated visual explanations.
+🔗 https://www.3blue1brown.com
+㉓ BetterExplained
+Learn mathematics through intuitive explanations that focus on understanding concepts rather than simply memorizing formulas.
+🔗 https://betterexplained.com
+㉔ University of Waterloo Open Math
+Access university-level mathematics course materials, explanations and interactive practice exercises with feedback. A free alternative to subscription-based platforms such as Math Academy.
+🔗 https://open.math.uwaterloo.ca
+㉕ Paul's Online Math Notes
+Study algebra, calculus and differential equations through detailed lecture notes, worked examples and practice problems.
+🔗 https://tutorial.math.lamar.edu
+㉖ Desmos
+Visualize mathematical equations, explore functions and understand relationships between variables using interactive graphing calculators.
+🔗 https://www.desmos.com
+㉗ GeoGebra
+Explore geometry, algebra, calculus, statistics and mathematical concepts through interactive visualizations, calculators and simulations.
+🔗 https://www.geogebra.org
+㉘ Wolfram Alpha
+Explore mathematical calculations, equations, scientific questions and structured data. Basic results are free, while some detailed step-by-step solutions require a subscription.
+🔗 https://www.wolframalpha.com
+㉙ The Physics Classroom
+Understand fundamental physics concepts through tutorials, illustrations, interactive simulations and practice exercises.
+🔗 https://www.physicsclassroom.com
+㉚ HyperPhysics
+Explore interconnected explanations of mechanics, electricity, magnetism, thermodynamics, quantum physics and other scientific principles.
+🔗 http://hyperphysics.phy-astr.gsu.edu
+
+4/ Learn science, neuroscience, philosophy and humanities
+㉛ The Feynman Lectures on Physics
+Read Richard Feynman's famous physics lectures covering mechanics, electromagnetism and quantum mechanics, available online through Caltech.
+🔗 https://www.feynmanlectures.caltech.edu
+㉜ Chemistry LibreTexts
+Access free chemistry textbooks and educational materials covering organic chemistry, analytical chemistry, biochemistry and physical chemistry.
+🔗 https://chem.libretexts.org
+㉝ HHMI BioInteractive
+Explore biology through scientific animations, interactive activities, educational videos and real-world research examples.
+🔗 https://www.biointeractive.org
+㉞ Learn.Genetics
+Develop your understanding of DNA, genetics, heredity, biotechnology and cell biology through educational resources from the University of Utah.
+🔗 https://learn.genetics.utah.edu
+㉟ Neuroscientifically Challenged
+Learn how the human brain and nervous system work through beginner-friendly neuroscience articles and educational videos.
+🔗 https://neuroscientificallychallenged.com
+㊱ Stanford Encyclopedia of Philosophy
+Explore detailed academic articles written and maintained by philosophy experts, covering ethics, logic, consciousness, knowledge and philosophical theories.
+🔗 https://plato.stanford.edu
+㊲ Internet Encyclopedia of Philosophy
+Read scholarly yet accessible articles about philosophical thinkers, major theories, historical movements and ethical questions.
+🔗 https://iep.utm.edu
+㊳ Philosophize This!
+Learn about influential philosophers, philosophical movements and complex ideas through accessible podcast episodes.
+🔗 https://philosophizethis.org
+㊴ Crash Course
+Study history, economics, psychology, literature, biology, computer science and other subjects through engaging educational video series.
+🔗 https://thecrashcourse.com
+㊵ TED Talks
+Explore presentations from researchers, scientists, entrepreneurs, educators and professionals covering technology, business, psychology, creativity and human behavior.
+🔗 https://www.ted.com/talks
+
+
+5/ Explore advanced knowledge, artificial intelligence and computer science
+㊶ Big Think
+Watch expert interviews and explore educational articles about science, psychology, leadership, philosophy, technology and human intelligence. Some premium content requires payment.
+🔗 https://bigthink.com
+㊷ Aeon
+Read thought-provoking essays exploring philosophy, psychology, science, culture, society and the complexities of human existence.
+🔗 https://aeon.co
+㊸ Quanta Magazine
+Explore research-based journalism explaining important discoveries in mathematics, physics, biology and theoretical computer science.
+🔗 https://www.quantamagazine.org
+㊹ Nautilus
+Discover educational articles connecting science with technology, nature, philosophy and culture. Free article access is limited.
+🔗 https://nautil.us
+㊺ arXiv
+Access research papers and preprints covering artificial intelligence, computer science, mathematics, physics, statistics and other scientific disciplines. Remember that preprints may not have undergone peer review.
+🔗 https://arxiv.org
+㊻ Distill
+Explore an archive of interactive machine learning articles covering neural networks, AI interpretability, optimization and complex mathematical concepts.
+🔗 https://distill.pub
+㊼ fast.ai
+Learn practical artificial intelligence and deep learning through free, hands-on courses focused on building real machine learning applications.
+🔗 https://www.fast.ai
+㊽ Dive into Deep Learning
+Access an interactive deep learning textbook combining theoretical explanations, mathematics and practical programming exercises.
+🔗 https://d2l.ai
+㊾ Nand2Tetris
+Understand how computers work by building a computer system from basic logic gates through hardware, assembly language, compilers and operating system components.
+Free project materials are available directly on the website.
+🔗 https://www.nand2tetris.org
+㊿ Teach Yourself Computer Science
+Follow a structured self-study curriculum covering programming, computer architecture, algorithms, mathematics, operating systems, networking, databases and distributed systems. It recommends lectures and textbooks, some of which may require purchase.
+🔗 https://teachyourselfcs.com
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
