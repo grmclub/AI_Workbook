@@ -113,6 +113,112 @@ You can access it through the OpenAI API using the model ID:
 gpt-6.3-astra
 You can also explore it through Codex.
 -------------------------------------------------
+🚨 These 10 skills could define your next five years.
+AI literacy tops the WEF rankings.See the full list 👇
+
+1/ Master the two most in-demand AI skills
+According to the World Economic Forum's Future of Jobs Report 2027, published in December 2026, these 10 skills are expected to experience the fastest growth in demand by 2032.
+① AI literacy
+82% of surveyed employers expect this skill to grow in importance.
+AI literacy means understanding how AI works, what it can accomplish, where it fails and how to use it effectively.
+What to learn:
+• Prompt engineering and context engineering.
+• Using AI for research, writing and problem-solving.
+• Evaluating AI-generated responses.
+• Understanding AI limitations, privacy and responsible usage.
+② AI, automation and data application
+80% of surveyed employers expect this skill to grow in importance.
+Knowing how to use AI is different from knowing how to implement it in real-world workflows.
+What to learn:
+• AI agents and automated workflows.
+• Data analysis and visualization.
+• No-code automation with n8n, Make and Zapier.
+• API integrations and basic Python.
+• Applying AI to business operations.
+Start by automating one repetitive task from your daily work.
+
+2/ Develop essential technology skills
+③ Cybersecurity and networks
+As businesses become increasingly dependent on digital systems, protecting those systems becomes more important.
+What to learn:
+• Network security fundamentals.
+• Cloud security and data protection.
+• Phishing and social engineering prevention.
+• Identity and access management.
+• Cybersecurity risk assessment.
+Learning platform: skillsforall.com
+④ Technological literacy (excluding AI)
+This means being comfortable understanding, operating and adapting to digital technologies beyond artificial intelligence.
+What to learn:
+• Cloud computing fundamentals.
+• Spreadsheets and databases.
+• Digital productivity software.
+• Basic programming and APIs.
+• Troubleshooting common technical problems.
+You don't necessarily need to become a programmer. Focus on understanding how technology works and how different systems connect.
+
+3/ Become adaptable and creative
+⑤ Agility, flexibility and resilience
+As technology changes job responsibilities, the ability to adapt, learn new processes and recover from setbacks becomes increasingly valuable.
+How to develop it:
+• Practice working with unfamiliar technologies.
+• Learn to adjust your plans when circumstances change.
+• Develop emotional regulation and stress management.
+• Treat constructive criticism as an opportunity to improve.
+• Become comfortable making decisions under uncertainty.
+⑥ Creative thinking
+AI can generate thousands of ideas, but identifying original opportunities and developing meaningful solutions still requires creative judgment.
+How to develop it:
+• Generate multiple solutions to the same problem.
+• Combine ideas from unrelated industries.
+• Experiment with design thinking.
+• Practice brainstorming without immediately judging ideas.
+• Build prototypes and test your assumptions.
+Don't just ask AI for ideas. Challenge, combine and improve the ideas it generates.
+
+4/ Strengthen your thinking and learning abilities
+⑦ Analytical and systems thinking
+This is the ability to break down complex problems, identify patterns, understand relationships and make evidence-based decisions.
+What to learn:
+• Critical thinking.
+• Root cause analysis.
+• Data interpretation.
+• Decision-making frameworks.
+• Systems thinking and process mapping.
+Practice by taking a real business problem, identifying its underlying causes, comparing possible solutions and evaluating their consequences.
+⑧ Curiosity and lifelong learning
+Learning a skill once is no longer enough. You need the ability to continuously update your knowledge as industries and technologies evolve.
+How to develop it:
+• Dedicate 30 minutes daily to learning.
+• Follow reliable industry publications.
+• Practice active recall and spaced repetition.
+• Complete practical projects instead of only watching tutorials.
+• Regularly review which skills your industry demands.
+Use tools like NotebookLM, ChatGPT and Claude to create personalized learning plans, practice exercises and knowledge assessments.
+
+5/ Master the skills that connect people
+⑨ Leadership and social influence
+Leadership is not limited to managing employees. It includes communicating a vision, influencing decisions, building trust and guiding people toward shared goals.
+What to learn:
+• Effective communication.
+• Negotiation and persuasion.
+• Decision-making.
+• Conflict resolution.
+• Giving and receiving feedback.
+• Emotional intelligence.
+Practice by taking ownership of projects, mentoring others and presenting your ideas clearly.
+⑩ Collaboration
+Working effectively with people from different backgrounds, departments and areas of expertise is an increasingly important professional skill.
+What to learn:
+• Active listening.
+• Cross-functional teamwork.
+• Collaborative problem-solving.
+• Remote team communication.
+• Sharing knowledge and responsibilities.
+• Managing disagreements constructively.
+The strongest approach is to combine these skills rather than learn them in isolation.
+For example, combine AI literacy, data analysis and creative thinking if you work in marketing. Combine automation, systems thinking and leadership if you manage a business.
+Build a combination of technical and human skills that directly supports your career.
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
