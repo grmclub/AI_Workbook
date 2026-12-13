@@ -1,0 +1,244 @@
+
+-------------------------------------------------
+Turn 3 minutes of questions into qualified leads.
+Give vỉsitors personalized feedback on their business. Here's the exact workflow 👇
+
+1/ BUILD A 3-MINUTE BUSINESS AUDIT INSTEAD OF A CONTACT FORM
+Most service company websites ask visitors to fill out a contact form.
+Name. Email. Message. Submit.
+But visitors often aren't ready to contact a company. They're still figuring out what's wrong with their business and whether they need help.
+A short diagnostic can serve both purposes.
+The visitor gets useful feedback. Your business learns what they need.
+Let's build a free example called:
+"3-Minute Lead Conversion Health Check"
+It helps service businesses identify problems in how they capture, qualify, and convert inquiries.
+You'll need:
+• Tally: https://tally.so
+• Google Sheets or an existing CRM
+• An optional automation tool such as Make or Zapier
+Typeform (https://typeform.com) is another option, but its free plan has response limits. Tally includes conditional logic, calculations, and custom result pages on its free plan.
+Start in Tally:
+Create a new form.
+Add the title and a short explanation.
+Enable the progress bar in Form Settings.
+Use mostly multiple-choice questions.
+Divide the form into short pages.
+Suggested introduction:
+"Find out where your business may be losing potential customers. Answer a few questions to receive a free assessment and practical recommendations."
+Keep the diagnostic focused on one business problem.
+A marketing agency might assess lead conversion. A web design company could assess website performance. A consulting business could assess operational efficiency.
+For this example, we'll assess five parts of a company's lead conversion process.
+The goal is to make the audit short enough to complete in approximately three minutes while collecting information that helps identify real service opportunities.
+
+2/ WRITE FIVE QUESTIONS THAT ACTUALLY DIAGNOSE THE BUSINESS
+Avoid questions that collect information without producing a useful recommendation.
+Each question should reveal a specific weakness, capability, or process gap.
+Here are five questions for our Lead Conversion Health Check.
+QUESTION 1: LEAD SOURCE TRACKING
+"Do you know which marketing channels generate your customer inquiries?"
+A. No, we don't track this.
+B. We track some sources.
+C. We consistently track lead sources.
+QUESTION 2: RESPONSE SPEED
+"How quickly does your team usually respond to new inquiries?"
+A. More than 24 hours.
+B. Within 1 to 24 hours.
+C. Usually within 1 hour.
+QUESTION 3: LEAD QUALIFICATION
+"Do you have a consistent way to identify which inquiries are a good fit?"
+A. No qualification process.
+B. We qualify leads manually, but inconsistently.
+C. We use clear qualification criteria.
+QUESTION 4: FOLLOW-UP SYSTEM
+"What happens when a prospect doesn't respond to your first message?"
+A. Usually nothing.
+B. Someone follows up when they remember.
+C. We have a defined follow-up process.
+QUESTION 5: CONVERSION MEASUREMENT
+"Do you measure how many inquiries become paying customers?"
+A. No, we don't measure this.
+B. We track some conversions.
+C. We consistently track conversion rates.
+Now add three short qualification questions:
+"Which service does your business provide?" Use a dropdown relevant to your industry.
+"Approximately how many customer inquiries do you receive per month?" Use ranges such as 0–10, 11–50, 51–200, and 200+.
+"When are you looking to improve this process?"
+• Immediately
+• Within 1–3 months
+• Just researching
+The first five questions diagnose the business.
+The final three help your sales team understand the prospect's business, scale, and urgency.
+Don't confuse those two purposes.
+A business with weak processes isn't automatically a qualified customer. You still need to establish whether your service fits its needs.
+
+3/ TURN THE ANSWERS INTO A SCORE AND PERSONALIZED RECOMMENDATIONS
+Now give the diagnostic a scoring system.
+For each of the five diagnostic questions:
+• Answer A = 0 points
+• Answer B = 1 point
+• Answer C = 2 points
+Maximum score: 10.
+This creates three result categories:
+0–3: Significant Process Gaps
+4–7: Partially Developed Process
+8–10: Established Process
+These are practical assessment categories, not scientifically validated performance benchmarks.
+BUILD THE SCORE IN TALLY
+Type / and insert a Calculated field.
+Name it AuditScore.
+Select Number and set its initial value to 0.
+Below each diagnostic question, insert a Conditional logic block using /logic.
+Add rules that increase AuditScore by 1 for answer B or 2 for answer C.
+Answer A adds nothing.
+Each selected answer should trigger only its corresponding score calculation.
+Next, create three separate Thank You pages.
+Use conditional logic immediately before submission to send respondents to the correct results page based on AuditScore.
+Now write useful feedback for each category.
+RESULT A: SCORE 0–3
+"Your lead conversion process has several important gaps.
+You may be losing opportunities because inquiries aren't consistently tracked, qualified, or followed up.
+Recommended priorities:
+Start recording every inquiry and its source.
+Assign someone to respond to new leads.
+Create a simple follow-up checklist.
+Focus on establishing reliable processes before adding more complexity."
+RESULT B: SCORE 4–7
+"Your business has some useful processes, but important gaps remain.
+Recommended priorities:
+Standardize how your team qualifies leads.
+Improve follow-up consistency.
+Measure conversion rates by lead source.
+Your next step is to improve the parts of the process that already exist."
+RESULT C: SCORE 8–10
+"Your business reports having several established lead conversion processes.
+Recommended priorities:
+Review actual response-time data.
+Compare conversion rates across marketing channels.
+Identify which stages of your sales process have the highest drop-off.
+Your next opportunity may be optimization rather than rebuilding."
+For more precise personalization, create additional result paths for important weaknesses.
+For example:
+If someone answers "More than 24 hours" to response speed, provide this recommendation:
+"Set up instant inquiry notifications and assign a response owner. Track how long each new inquiry waits for its first reply."
+Tally supports additional conditional result paths, so you can match recommendations to specific answers instead of showing generic advice to everyone.
+A score gives visitors a quick overview.
+A recommendation tells them what to do next.
+
+4/ CAPTURE LEADS WITH CONSENT AND SEND THEIR DETAILS TO YOUR CRM
+Once the diagnostic is complete, invite visitors to continue the conversation.
+Add an optional contact section before the final submission:
+"Want help improving your results?"
+Collect:
+• Name
+• Work email
+• Company name
+Explain how those details will be used.
+For example:
+"Share your work email if you'd like our team to contact you about your assessment."
+Add a separate, unchecked marketing consent checkbox if you want to send promotional emails.
+Include a link to your privacy policy.
+Visitors should still receive their on-screen results even if they decline to provide contact details.
+Now connect Tally to your lead management system.
+OPTION A: FREE GOOGLE SHEETS WORKFLOW
+Publish your Tally form.
+Open its Integrations tab.
+Select Google Sheets.
+Connect your Google account.
+Choose a new or existing spreadsheet.
+Test a submission and confirm the data appears.
+Create useful fields for reviewing responses:
+Name | Email | Company | Service Type | Monthly Inquiries | Timeline | AuditScore | Main Weakness | Contact Permission | Status
+You can derive Main Weakness from a zero-scored answer or ask respondents to select their biggest challenge.
+OPTION B: CONNECT A CRM
+Use Zapier or Make to connect Tally with HubSpot, Pipedrive, or another supported CRM.
+Configure the workflow:
+Trigger: New Tally submission.
+Action: Find an existing CRM contact by email, or create one if needed.
+Map:
+• Contact information
+• Company details
+• Audit score
+• Diagnostic answers
+• Main problem
+• Purchase timeline
+• Consent status
+If your CRM supports custom properties, create fields for AuditScore and Main Weakness.
+Tag contacts based on their needs:
+• Lead Tracking
+• Response Speed
+• Qualification
+• Follow-Up
+• Conversion Analytics
+Keep the audit score separate from sales priority.
+For example, a business scoring 2/10 might have serious operational gaps but no plans to hire anyone.
+A business scoring 7/10 might have a specific problem your company solves and an immediate need.
+The second business could be a better sales opportunity.
+One important detail: Tally's form integrations can be free, but automation platforms and CRMs may have their own plan limits or charges.
+
+5/ TURN DIAGNOSTIC RESULTS INTO RELEVANT FOLLOW-UP OFFERS
+Don't show everyone the same "Book a Call" message.
+Match the next step to the problem identified in the assessment.
+For example:
+IF THE MAIN PROBLEM IS SLOW RESPONSE TIMES:
+Offer: "Get a Free Lead Response Workflow Review."
+Explain that you'll review how inquiries reach the team and identify practical improvements.
+IF THE MAIN PROBLEM IS POOR QUALIFICATION:
+Offer: "Request a Lead Qualification Strategy Session."
+Focus the conversation on qualification questions, lead routing, and sales handoffs.
+IF THE MAIN PROBLEM IS WEAK FOLLOW-UP:
+Offer: "Get a Follow-Up Process Review."
+Discuss follow-up timing, ownership, and messaging.
+IF THE BUSINESS IS ALREADY WELL ORGANIZED:
+Offer: "Book a Conversion Optimization Consultation."
+Focus on measurable bottlenecks rather than basic setup.
+Add the relevant offer to the corresponding result page.
+If someone requests contact, use their diagnostic information to make your response specific.
+Example:
+"Hi [Name],
+Thanks for completing our Lead Conversion Health Check.
+You mentioned that your team doesn't have a consistent follow-up process.
+We can review your current workflow and identify where inquiries may be getting lost.
+Would you like to schedule a short review?"
+Only send promotional follow-ups where you have the required permission. Respect opt-outs and applicable privacy rules.
+BEFORE PUBLISHING, TEST THE COMPLETE SYSTEM
+Run at least three test submissions:
+Test 1: All A answers. Expected score: 0.
+Test 2: All B answers. Expected score: 5.
+Test 3: All C answers. Expected score: 10.
+Also test the score boundaries: 3, 4, 7, and 8.
+Confirm that:
+• Each answer changes the score correctly.
+• The right result page appears.
+• Recommendations match the diagnostic.
+• Optional contact fields work.
+• Consent choices are stored correctly.
+• CRM records contain the correct information.
+• Returning contacts aren't unnecessarily duplicated.
+• Follow-up offers and booking links work.
+Ask a few people to complete the form on mobile. Check whether it actually takes around three minutes.
+Once everything works, embed the audit on your website using Tally's Share options.
+Good placements include:
+• Your homepage
+• Relevant service pages
+• A dedicated assessment landing page
+• A replacement or alternative to your generic contact form
+Instead of a button saying "Contact Us," you can test:
+"Check Your Business's Lead Conversion Health"
+Finally, measure more than the number of submissions.
+Track:
+• Assessment starts
+• Assessment completion rate
+• Opt-in or contact request rate
+• Qualified leads generated
+• Consultations booked
+• Customers acquired
+Compare those results with your previous contact form over a meaningful period.
+The goal isn't to collect as many email addresses as possible.
+It's to give visitors an assessment worth completing while helping your business identify which prospects need your services and what conversation to have next.
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
