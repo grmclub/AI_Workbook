@@ -392,10 +392,36 @@ Focus on what matters most instead of trying to learn everything.
 Prompt:
 "I want to improve my [skill] in 30 days. Identify the 20% of activities likely to deliver the most progress. Create a daily learning schedule with measurable targets and highlight common beginner mistakes."
 -------------------------------------------------
--------------------------------------------------
--------------------------------------------------
--------------------------------------------------
+🚨 CLAUDE CAN NOW TEACH YOU AI AUTOMATION FOR FREE.
+7 PROMPTS TO BUILD YOUR FIRST WORKFLOW:
 
+Pick the right task first. Then build.
+1/ The Automation Blueprint:
+"Act as an automation consultant and workflow designer. Build a complete plan for my first automated workflow. Analyze my job, the tasks I repeat every week, the apps I already use and the hours each task takes. Design a ranked list of tasks to automate, the best first workflow, the tools it needs, each step in order and a test plan."
+
+2/ The Trigger and Action Map:
+"Act as a no-code automation builder. Map the workflow I picked into triggers and actions. Analyze what starts the task, the information it needs, where that information lives and where the result should go. Give me each trigger, each action in order, the data passed between steps, the apps to connect and the settings for every step."
+
+3/ The Tool Picker:
+"Act as an automation tools advisor. Help me choose the right tool for my first workflow. Analyze my budget, my technical comfort, the apps I need to connect and how often the workflow runs. Compare three popular automation tools on price, ease of setup, app connections and limits, then recommend one with the reason and a setup checklist."
+
+4/ The Email Sorting Workflow:
+"Act as an inbox automation specialist. Design a workflow that sorts my incoming email without me touching it. Analyze the types of email I get, my senders, the replies I write most and what I need to see first. Design the sorting rules, the labels, three reply drafts the workflow can prepare and a daily summary of what matters."
+
+5/ The Content Repurposing Flow:
+"Act as a content operations manager. Build a workflow that turns one piece of my content into posts for every channel. Analyze my main format, my channels, my posting schedule and the tone of each platform. Design the trigger, the steps that rewrite the content per channel, a review step before anything posts and a tracking sheet for what went out."
+
+6/ The Error Proofing Check:
+"Act as a quality tester for automations. Stress test the workflow I built before I trust it with real work. Analyze each step, the data it receives, the apps it touches and what happens if one fails. Give me ten test cases, the likely failure points, the alerts to set up and a manual backup plan for when something breaks."
+
+7/ The Next Five Automations:
+"Act as an automation strategist. Plan my next five workflows now that the first one runs. Analyze the time my first workflow saves, my remaining repeat tasks, my tools and what slows my week down most. Design five workflows ranked by hours saved, the effort each takes to build, the order to build them and one metric to track for each."
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
 
 
 
