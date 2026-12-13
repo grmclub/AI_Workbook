@@ -197,6 +197,42 @@ Review these resume bullets [paste bullets]. Flag up to 5 phrases a recruiter mi
 9. Check what survives when you copy your resume as plain text
 Here’s the text copied from my final resume file [paste copied text]. Check whether my name and contact details, section headings, job titles, employers, dates, and bullets still appear in the right order. Quote any text that looks scrambled, duplicated, or attached to the wrong job. Give me a short list of what to fix in the original file, in priority order.
 -------------------------------------------------
+3 AI prompts every professional should try. Optimize your LinkedIn for recruiter searches.
+
+1/ IDENTIFY WHAT MAKES YOU HIREABLE
+Open ChatGPT (https://chatgpt.com) or Claude (https://claude.ai) and use these three prompts in the same conversation, one at a time.
+PROMPT 1: Discover Your Professional Strengths
+"Act as my personal career coach. Interview me by asking one question at a time about my target job, professional experience, achievements, technical skills, transferable skills, qualifications, and what makes me different from other candidates.
+Once the interview is complete, identify my strongest selling points, relevant professional keywords, and the value I can bring to potential employers. Create a professional positioning strategy for my LinkedIn profile."
+Answer every question honestly and provide specific examples whenever possible. Don't skip this step.
+
+2/ FIND WHAT'S WRONG WITH YOUR LINKEDIN PROFILE
+Copy your LinkedIn headline, About section, Experience section, and Skills section. Collect 2-3 job descriptions for positions you want.
+Submit everything with this prompt.
+PROMPT 2: Audit Your LinkedIn Profile
+"Act as an experienced LinkedIn recruiter and career strategist. Analyze my existing LinkedIn profile against my target job descriptions and previous interview answers.
+Identify the top 3 problems that could be hurting my chances with recruiters. Look for missing industry keywords, weak professional positioning, unclear achievements, irrelevant information, and missing skills.
+Explain exactly what I should change, remove, or add. Prioritize improvements according to their relevance to my target position."
+
+3/ REWRITE YOUR LINKEDIN PROFILE
+Now use the information gathered from the previous two prompts to improve your profile.
+PROMPT 3: Optimize Your LinkedIn Profile
+"Using my interview answers, LinkedIn profile audit, and target job descriptions, rewrite my LinkedIn profile to improve its relevance to recruiters hiring for my desired position.
+Create:
+• A professional, keyword-rich headline.
+• A compelling About section.
+• Three achievement-focused experience bullets.
+• A prioritized list of relevant professional skills.
+Naturally incorporate industry-specific keywords. Highlight my genuine achievements and professional strengths. Make everything clear, credible, and easy for recruiters to understand.
+Do not invent qualifications, experiences, achievements, or numerical results."
+Once completed:
+• Verify every AI-generated statement.
+• Update your LinkedIn profile.
+• Add your relevant skills.
+• Enable the Open to Work feature.
+• Specify your preferred job titles, locations, and employment types.
+Open to Work settings: https://www.linkedin.com/help/linkedin/answer/a507508
+Remember, profile optimization can improve your discoverability and professional presentation, but it does not guarantee recruiter messages, interviews, or job offers.
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
