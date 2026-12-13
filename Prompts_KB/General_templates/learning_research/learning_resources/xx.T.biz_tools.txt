@@ -135,5 +135,84 @@ You don't need subscriptions to every tool mentioned here.
 Start with one research tool, one content writing tool, one image generator, one video generator, and one automation platform.
 Compare their subscription costs, usage limits, commercial rights, and output quality before paying for additional tools. Only add another subscription when it solves a problem your existing tools cannot.
 -------------------------------------------------
+🚨 Goodbye complicated e-commerce tools. Meet Amboras AI.
+Build and manage your store just by chatting.
+Here's how it works 👇
+
+1/
+Meet Amboras, an AI-powered platform that lets you build, manage and improve an online store by simply chatting with AI.
+The story behind this startup is interesting.
+Two brothers, Amin and Imad Mokadem, say they grew an e-commerce brand to $200,000 in monthly revenue while studying at ETH Zurich.
+But the cost of hiring developers, designers, agencies and paying for multiple software subscriptions kept eating into their profit margins.
+So they built Amboras, a Y Combinator-backed startup that brings these tasks into one AI-powered platform.
+Visit: https://www.amboras.com
+
+2/
+Build an entire online store using natural language.
+Open Amboras and describe what you want to sell, your target customers and your preferred brand style.
+For example, enter this prompt:
+"Build a professional online store for my premium skincare brand. My target customers are women aged 25-45. Use a clean, minimal design with elegant colors. Create a homepage, product pages, shopping cart and checkout. Make the website mobile-friendly and easy to navigate."
+Amboras can generate:
+• Storefront design and branding
+• Product pages and descriptions
+• Product images and graphics
+• Shopping cart and checkout
+• Promotional offers
+• Mobile-friendly layouts
+You can continue editing the store by chatting with its built-in AI assistant instead of manually editing every section.
+Review the generated content, connect your payment methods, configure shipping and publish your store.
+
+3/
+Manage your store through AI conversations.
+Amboras connects its AI assistant directly to your store, including your products, orders, customers and analytics.
+Instead of switching between different applications, you can give instructions like:
+• "Redesign my homepage with a more premium appearance."
+• "Generate lifestyle product images using my uploaded product photos."
+• "Rewrite my product descriptions to address common customer concerns."
+• "Create a three-email abandoned cart recovery campaign."
+• "Optimize my product pages for relevant Google search keywords."
+• "Analyze my store performance and identify potential reasons why visitors are not purchasing."
+The platform combines store management, AI image generation, email marketing, SEO, analytics and promotional tools.
+Always review generated product claims, images and promotional content before publishing.
+
+4/
+Let AI test which version of your store performs better.
+One of Amboras's most interesting features is AI-powered A/B testing.
+Instead of guessing which design, headline or offer will generate more sales, you can test different versions with real visitors.
+For example, give it this instruction:
+"Create two versions of my product page. Keep the original version unchanged and create another version with a stronger headline and clearer product benefits. Split visitor traffic equally between both versions and compare their purchase conversion rates."
+You can also test:
+• Product pricing
+• Discount offers
+• Product bundles
+• Call-to-action buttons
+• Homepage layouts
+• Free shipping offers
+• Product images
+Review the results after collecting enough visitor data. Consider conversion rates, revenue and profit margins before choosing the winning version.
+
+5/
+Can Amboras replace your entire e-commerce team?
+Not completely.
+It can reduce your dependence on developers, designers, separate marketing applications and conversion optimization specialists.
+However, you are still responsible for:
+• Finding products people want to buy
+• Attracting potential customers
+• Managing suppliers and fulfillment
+• Maintaining product quality
+• Providing customer support
+• Keeping the business profitable
+Amboras does not replace Meta Ads or eliminate the need for customer acquisition. It helps you build and improve the store where those customers arrive.
+It is also a paid platform. Check its plans before getting started:
+https://www.amboras.com/pricing
+The biggest change is how online stores can be managed. Instead of briefing several specialists for every website update, business owners can increasingly describe what they want, review the AI's work and test changes using real customer data.
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
