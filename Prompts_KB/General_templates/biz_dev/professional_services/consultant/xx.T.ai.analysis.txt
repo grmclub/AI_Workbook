@@ -34,6 +34,84 @@ Why: The wrong model can leak data or break the law.
 "Act as a procurement strategist. Using everything above [paste comparisons], build a weighted decision matrix for my priorities, rank every model, and give me a final recommendation with one backup option. Explain the trade-off in one paragraph."
 Why: A clear, defensible choice beats endless testing.
 -------------------------------------------------
+🚨 GPT-6.3 ASTRA IS HERE! OpenAI Just Released Its New Flagship AI Model!
+GPT-6.3 Astra is designed to handle complex coding projects, create websites, understand audio and video, assist with professional work and work through demanding tasks for extended periods.
+Here are 8 major things you should know about this Upgrade 👇
+
+📌 1. More Powerful Coding And Software Development
+GPT-6.3 Astra is built to handle more demanding software engineering tasks.
+You can use it to:
+Build websites and functional applications.
+Debug complicated code.
+Convert software from one programming language to another.
+Improve existing projects.
+Work through technical problems and software testing.
+It is also better at understanding existing project structures and following established coding conventions.
+
+📌 2. It Can Understand Audio And Video Directly
+This is one of the biggest upgrades.
+Instead of relying only on transcripts or extracting individual video frames, Astra can process audio and video information directly.
+You can use it to:
+Analyse uploaded video recordings.
+Understand conversations and speaker changes.
+Identify sounds and actions happening in a video.
+Examine movement and visual details.
+Connect what is being said with what is happening on screen.
+For content creators, marketers and researchers, this opens up interesting possibilities.
+
+📌 3. Better Image, Animation And Visual Design Work
+Astra also brings improvements to creative workflows.
+It can help you:
+Build more polished website layouts.
+Create interactive visual experiences.
+Develop animations.
+Generate creative prototypes.
+Make precise changes to visual projects.
+OpenAI says early testers preferred Astra's website designs over GPT-6.2 Astra's in nearly four out of five comparisons.
+
+📌 4. It Can Work On Complex Projects For Hours
+OpenAI is introducing something called Persistent Mode in Codex and the Responses API.
+This allows Astra to spend considerably more time working on a single task.
+In supported workflows, it can work independently for hours and sometimes more than a day.
+For example, it can build an animation, test different approaches, identify problems and refine the result.
+This is particularly useful for developers, researchers and people handling complex projects.
+
+📌 5. Better At Professional And Business Tasks
+Astra is also designed to handle demanding professional assignments.
+It can assist with:
+Financial modelling and business analysis.
+Research across multiple documents.
+Complex spreadsheet-related work.
+Legal research and document preparation.
+Connecting information from different sources.
+It is better at retaining important details throughout longer projects and producing more polished results.
+
+📌 6. Three Times More Usage For Eligible ChatGPT Subscribers
+Here's another important update.
+OpenAI says GPT-6.3 Astra offers 3x more usage compared with GPT-6.2 Astra for users on the same Plus, Pro and Business plans.
+The goal is to make its most capable model available for more work without users hitting usage limits as quickly.
+
+📌 7. Faster API Performance Without Higher Model Prices
+For developers building applications with OpenAI models, there's good news.
+OpenAI says GPT-6.3 Astra API serving speeds are increasing by 25% for standard and fast modes.
+The API pricing remains unchanged from GPT-6.2 Astra:
+Input: $8 per million tokens.
+Cached input: $0.40 per million tokens.
+Output: $40 per million tokens.
+The model ID is gpt-6.3-astra.
+
+📌 8. How To Access GPT-6.3 Astra
+You can access it through several OpenAI products.
+For ChatGPT users:
+Open ChatGPT.
+Open the model selector at the top of your conversation.
+Look for GPT-6.3 Astra.
+Select it and start using it.
+It is rolling out to Plus, Pro, Business, Edu and Enterprise users. Availability may depend on your account and rollout status.
+For developers:
+You can access it through the OpenAI API using the model ID:
+gpt-6.3-astra
+You can also explore it through Codex.
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
