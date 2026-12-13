@@ -1,0 +1,42 @@
+
+-------------------------------------------------
+## Claude can compare AI models for any task
+
+1. THE TASK ANALYZER
+"Act as an AI solutions consultant. I need to choose an AI model for [task]. First, break the task into its requirements: input type, output type, accuracy needed, speed, budget, privacy, and volume. Then tell me which of these matter most for my use case."
+Why: You can't compare models until you know what the task actually demands.
+
+2. THE MODEL SHORTLISTER
+"Act as an AI model expert. Based on these requirements [paste], shortlist the 5 best models for my task from any provider (OpenAI, Anthropic, Google, Meta, open-source). For each: strengths, weaknesses, and ideal use case. Exclude anything that can't meet my must-haves."
+Why: Comparing 50 models is noise — the right 5 is signal.
+
+3. THE BENCHMARK DESIGNER
+"Act as an evaluation engineer. Create 10 realistic test prompts that represent my real task [task]. Include easy cases, edge cases, and one tricky case. For each, define what a great answer looks like so I can score fairly."
+Why: Generic benchmarks lie — your own test set tells the truth.
+
+4. THE HEAD-TO-HEAD TEST
+"Act as an impartial judge. I'll paste the same prompt and the responses from different models. Score each 1–10 on accuracy, clarity, usefulness and tone. Show a comparison table and declare a winner with reasons."
+Why: Side-by-side scoring removes hype and guesswork.
+
+5. THE COST ANALYZER
+"Act as an AI cost analyst. For these models [list] and my usage [tokens/day, requests/month], calculate the monthly cost of each. Then show cost per quality point and tell me which gives the best value, not just the lowest price."
+Why: The cheapest model is expensive if it creates rework.
+
+6. THE SPEED & RELIABILITY CHECK
+"Act as an infrastructure engineer. Compare these models [list] on latency, rate limits, uptime, context window and output consistency for my use case. Flag the one most likely to break under real traffic."
+Why: A brilliant model that times out still fails your users.
+
+7. THE PRIVACY & COMPLIANCE REVIEW
+"Act as a data protection advisor. Compare these models [list] on data privacy, training on your data, hosting region, and compliance (GDPR, SOC2, HIPAA if relevant). Tell me which are safe for my data and which to avoid."
+Why: The wrong model can leak data or break the law.
+
+8. THE DECISION MATRIX
+"Act as a procurement strategist. Using everything above [paste comparisons], build a weighted decision matrix for my priorities, rank every model, and give me a final recommendation with one backup option. Explain the trade-off in one paragraph."
+Why: A clear, defensible choice beats endless testing.
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
