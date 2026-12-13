@@ -340,6 +340,57 @@ REMEMBER MORE, AND BUILD REAL SKILLS. 👇
 "Create realistic scenarios where I must apply what I know about [TOPIC]. Gradually increase the difficulty and make me solve each situation before giving feedback, corrections, or explanations."
 
 -------------------------------------------------
+Stop using Claude with basic commands like "analyze this," or "give me ideas." 10 advanced prompts to get more out of Claude 👇
+
+01 | The Strategic Challenger
+Don't ask Claude to agree with you. Ask it to challenge you.
+Prompt:
+"Here's my plan: [paste]. Evaluate it from the perspective of a critical competitor. Identify the three biggest assumptions that could fail, explain the risks, and suggest early warning signs I should monitor."
+
+02 | The Expert Panel
+Turn Claude into a virtual panel of specialists.
+Prompt:
+"Answer this question: [question] from the perspectives of three specialists: [role], [role], and [role]. Have them challenge each other's viewpoints, debate the best approach, and deliver a practical recommendation."
+
+03 | The Knowledge Gap Finder
+Find the blind spots you didn't realize you had.
+Prompt:
+"Here's what I know about [topic]: [notes]. Skip the basics. Identify gaps in my understanding, challenge incorrect assumptions, and reveal the most important question I should explore next."
+
+04 | The Reverse Engineer
+Start with the destination and work backward.
+Prompt:
+"My goal is [goal]. Work backward from the desired outcome, identifying every milestone and prerequisite. Break everything into actionable steps until you reach the first task I can complete today."
+
+05 | The Strategic Interviewer
+Better questions lead to better answers.
+Prompt:
+"Before helping me with [task], ask me 10 insightful questions an experienced consultant would ask. Ask one at a time and wait for my answers. Then use my responses to deliver a personalized recommendation."
+
+06 | The Project Pre-Mortem
+Identify potential problems before they become expensive mistakes.
+Prompt:
+"Imagine my project, [project], failed six months from now. Identify the five most likely reasons, rank them by probability, and explain how each could be prevented. Suggest practical, low-cost solutions I can implement this week."
+
+07 | The Master Simplifier
+Understand difficult concepts without getting overwhelmed.
+Prompt:
+"Explain [concept] at three levels: a 12-year-old, an intelligent beginner, and an experienced professional. Adjust the language and depth for each level. Finish with a memorable real-world analogy."
+
+08 | The Professional Editor
+Make your writing stronger without losing your personality.
+Prompt:
+"Rewrite this content for [audience]: [draft]. Make it 30% shorter while preserving my voice, message, and intent. Explain the major changes and why they make the writing more effective."
+
+09 | The Smart Decision Matrix
+Stop relying entirely on guesswork.
+Prompt:
+"I'm choosing between [A], [B], and [C]. My priorities are [list]. Score each option from 1–10 against my priorities, show weighted calculations, compare trade-offs, and recommend the strongest choice. Explain what could change your recommendation."
+
+10 | The 80/20 Learning System
+Focus on what matters most instead of trying to learn everything.
+Prompt:
+"I want to improve my [skill] in 30 days. Identify the 20% of activities likely to deliver the most progress. Create a daily learning schedule with measurable targets and highlight common beginner mistakes."
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
