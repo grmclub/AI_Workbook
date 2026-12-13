@@ -494,6 +494,32 @@ Act as an elite website copywriter and brand strategist. Write the complete webs
 "Now act as my growth consultant. Combine everything you’ve discovered into a prioritised 7-day action plan. Tell me what to change first, why it matters and how to implement it."
 
 -------------------------------------------------
+🚨 Breaking: Claude can now help you build a professional website from scratch without writing a single line of code.
+Here are 8 prompt to launch your website 👇
+
+PROMPT 1: Find a Profitable Website Idea
+Act as an experienced web strategist and digital business consultant. Help me identify a profitable website idea based on my skills, interests, target audience, and budget. Suggest 5 website ideas, explain their revenue potential, target audience, essential features, and monetization strategies. Rank them by feasibility and business potential.
+
+PROMPT 2: Create a Complete Website Strategy
+Act as a professional website strategist. Develop a complete website plan for [BUSINESS/WEBSITE NAME], which operates in [INDUSTRY]. Define the target audience, website objectives, sitemap, essential pages, user journeys, core features, and recommended design direction. Make the website professional, user-friendly, mobile-responsive, and conversion-focused.
+
+PROMPT 3: Design a Premium Website UI
+Act as a senior UI/UX designer. Create a premium, modern website design concept for [BUSINESS NAME]. Use [BRAND COLOURS] as the primary palette. Define the typography, spacing, navigation, buttons, cards, layout, hero section, and footer. Prioritize visual hierarchy, accessibility, responsive layouts, and excellent user experience.
+
+PROMPT 4: Generate the Website
+Act as an expert website developer. Build a complete, functional, responsive website for [BUSINESS NAME] using [PREFERRED PLATFORM OR TECHNOLOGY]. Include the homepage, about page, services, contact page, navigation, interactive elements, and footer. Write clean, maintainable code and explain how to preview and deploy the website.
+
+PROMPT 5: Write Professional Website Content
+Act as a professional website copywriter and SEO specialist. Write compelling website content for [BUSINESS NAME]. Create persuasive headlines, subheadings, service descriptions, calls to action, about-us content, FAQs, and contact-page copy. Use clear, engaging language that builds trust and encourages visitors to take action.
+
+PROMPT 6: Make the Website Mobile-Friendly
+Act as an expert responsive web designer. Audit my website design and optimize it for smartphones, tablets, laptops, and desktops. Fix layout inconsistencies, typography, spacing, navigation, image scaling, buttons, and responsiveness. Ensure the experience is seamless across screen sizes.
+
+PROMPT 7: Optimize the Website for Google
+Act as a technical SEO expert. Optimize my website for search engines. Research relevant keywords, write SEO titles and meta descriptions, structure headings, optimize images, improve internal linking, recommend schema markup, and identify technical SEO issues. Create an actionable plan to improve organic visibility.
+
+PROMPT 8: Launch and Test the Website
+Act as a senior website QA engineer and launch consultant. Thoroughly audit my website before launch. Test all links, buttons, forms, navigation, mobile responsiveness, page loading speed, accessibility, security basics, and browser compatibility. Identify bugs, recommend fixes, and provide a step-by-step deployment checklist.
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
