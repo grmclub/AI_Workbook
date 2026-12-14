@@ -495,9 +495,41 @@ Prompt:
 
 9. SUMMARISE A TOPIC VISUALLY
 “Distil the information in my selected sources into a visually engaging summary presentation on [TOPIC] for [AGE/GRADE/LEVEL]. Highlight essential concepts, supporting facts and relevant examples through concise explanations, illustrations, diagrams and concept maps. Prioritise clarity, visual organisation and source accuracy.”
-
-
 -------------------------------------------------
+8 chatgpt prompts to simplfy lesson preparation and create engaging teaching materials
+
+1️. Create Structured Lesson Plans
+Prompt:
+"Create a detailed lesson plan on [TOPIC] for [GRADE/LEVEL] students studying [SUBJECT]. The lesson should last [DURATION] and address [LEARNING OBJECTIVES]. Include an engaging introduction, logically sequenced teaching stages, meaningful learning activities, guided and independent practice, formative assessment and a concluding activity. Specify the time, materials and teacher and student roles for each stage."
+
+2️. Explain Difficult Concepts
+Prompt:
+"Explain [CONCEPT] from [SUBJECT] to students at [GRADE/LEVEL] using clear, age-appropriate language. Break the concept into manageable parts and use relevant examples, analogies and real-world applications where appropriate. Identify common misconceptions and clarify potentially confusing aspects. Include short comprehension questions and a concise summary of the key points."
+
+3️. Create Classroom Presentations
+Prompt:
+"Create a visually engaging classroom presentation on [TOPIC] for [GRADE/LEVEL] students studying [SUBJECT]. Align the presentation with [LEARNING OBJECTIVES] and organise it into [NUMBER] logically sequenced slides. Include concise explanations, relevant examples, appropriate visuals, discussion questions and comprehension checks. Finish with a summary of the essential learning points."
+
+4️. Design Educational Worksheets
+Prompt:
+"Create a classroom-ready worksheet on [TOPIC] for [GRADE/LEVEL] students studying [SUBJECT]. Align the activities with [LEARNING OBJECTIVES] and include a variety of exercises that progress from basic understanding to application and critical thinking. Provide clear instructions, appropriate examples, sufficient space for answers and a separate answer key. Use a clean, readable and printable layout."
+
+5️. Create Educational Infographics
+Prompt:
+"Create a visually engaging educational infographic explaining [TOPIC] for [GRADE/LEVEL] students studying [SUBJECT]. Present essential information through concise text, relevant illustrations, diagrams and visual relationships. Organise the content logically using clear headings, readable typography and a consistent colour palette. Ensure factual accuracy, correct spelling and an uncluttered layout suitable for classroom use."
+
+6️. Design Interactive Classroom Activities
+Prompt:
+"Design [NUMBER] interactive classroom activities on [TOPIC] for [GRADE/LEVEL] students studying [SUBJECT]. Align each activity with [LEARNING OBJECTIVES] and promote active participation, collaboration, critical thinking or problem-solving. Provide clear instructions, required materials, estimated duration, grouping arrangements and expected learning outcomes. Ensure the activities are practical and appropriate for [CLASS SIZE] students."
+
+8️. Create Formative Assessment Tasks
+Prompt:
+"Create a set of formative assessment tasks on [TOPIC] for [GRADE/LEVEL] students studying [SUBJECT]. Align the tasks with [LEARNING OBJECTIVES] and include comprehension checks, short quizzes, application questions and exit tickets. Design questions that reveal students' understanding, learning gaps and common misconceptions. Provide an answer key, feedback suggestions and recommendations for adjusting subsequent instruction based on students' responses."
+
+7️. Differentiate Teaching Materials
+Prompt:
+"Adapt the provided teaching materials on [TOPIC] for [GRADE/LEVEL] students with different levels of prior knowledge, readiness and learning needs. Create three versions with appropriate levels of support and challenge. Adjust the complexity of explanations, instructions and activities while maintaining the core learning objectives. Include scaffolding, guided practice and extension tasks where appropriate."
+
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
