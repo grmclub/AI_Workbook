@@ -347,6 +347,40 @@ PROMPT 8: THE AUTOMATION PLAN
 "Here is my system from above. What can I automate with Claude + free tools? What should I NEVER automate (keep human)? Give me: 3 things to automate (e.g. Content ideas, Follow-up reminders, Weekly report), How to automate each with Claude + [Tool: Google Sheets / Meta Business Suite / WhatsApp], What to keep manual."
 Automate the repetitive. Keep the human for the relationship.
 -------------------------------------------------
+## Claude can build an AI agent to do sales forecast
+
+1. THE FORECAST BLUEPRINT
+"Act as a revenue operations lead. My business sells [product/service] at [price range] with a sales cycle of about [length]. Design the forecasting method that fits me: which data I need, whether to forecast by pipeline, run rate or bookings, and how far ahead I should look. Give me a step-by-step process the agent can repeat every month."
+Why: A forecast is only as good as the method behind it.
+
+2. THE DATA CLEANER
+"Act as a sales data analyst. Here is my raw sales data [paste or describe]. Clean it before forecasting: flag duplicates, missing deal values, stale opportunities, and inconsistent stages. Then give me a tidy table with the fields a forecast needs: deal, stage, value, close date, owner, last activity."
+Why: Garbage data in gives a confident, wrong forecast out.
+
+3. THE BASELINE ANALYST
+"Act as a revenue analyst. Using this historical data [paste], calculate my real numbers: average deal size, win rate, sales cycle length, and conversion rate per stage. Show the trend over [time period] and tell me which metric is quietly getting worse."
+Why: Your past performance is the most honest input a forecast has.
+
+4. THE PIPELINE SCORER
+"Act as a forecast engineer. Take my current pipeline [paste] and build a weighted forecast: assign a probability to each stage, calculate expected revenue per deal, and total it for this month and this quarter. Show the top 5 deals that swing the number most."
+Why: Not all pipeline is equal — weighting it shows the truth.
+
+5. THE SEASONALITY ADJUSTER
+"Act as a demand planner. Review my sales history [paste] for seasonality, month-end spikes, holiday dips and growth trend. Adjust next quarter's forecast for these patterns and explain each adjustment in one line. Flag any month where the pattern is unreliable."
+Why: Forecasts that ignore seasons are wrong every year at the same time.
+
+6. THE SCENARIO PLANNER
+"Act as a CFO. Build three versions of next quarter's forecast — worst, base and best case. For each, state the assumptions, the revenue, and the one variable that decides which scenario happens. Then tell me what I should do differently in the worst case."
+Why: One number is a guess. Three scenarios are a decision.
+
+7. THE EARLY WARNING RADAR
+"Act as a sales risk analyst. Based on my pipeline data [paste], identify the leading indicators that predict a shortfall: slipping close dates, deals stuck in one stage, falling activity, longer cycles. List every deal at risk and the action to save it this week."
+Why: The forecast's job isn't to predict the future — it's to warn you early enough to change it.
+
+8. THE ACCURACY LOOP
+"Act as a forecast auditor. Compare last month's forecast [paste] with what actually closed [paste]. Calculate the error, explain the biggest misses, and tell me which assumption to fix in the model. Then update the forecasting rules so next month is more accurate."
+Why: A forecast you never audit stays wrong forever.
+
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
