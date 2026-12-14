@@ -586,6 +586,32 @@ Use these 12 prompts instead to see the real magic.
 "Redesign [attached presentation] for [audience] and [presentation goal]. First identify its core argument, repeated content, and unsupported claims. Then rebuild it as [number] editable slides, each with one message and a headline stating the takeaway. Turn processes into diagrams, comparisons into aligned columns, and numerical evidence into charts. Use [brand colors] and consistent typography. Aim for 30 visible words per slide; move necessary detail into notes. Preserve facts, qualifications, and sources. Flag contradictions for review."
 
 -------------------------------------------------
+Goodbye PowerPoint! Turn any rough idea into a stunning slide deck with these 6 powerful Claude prompts. 👇
+
+1. Start with one big idea
+What should your audience remember tomorrow?
+I’m presenting [topic] to [audience]. By the end, I want them to [action or takeaway]. Give me one core message and the three strongest points to support it.
+
+2. Map the deck before you write it
+Give every slide a job.
+Turn that message into an outline for a [length]-minute presentation. Give each slide a title and a one-sentence purpose. Recommend a slide count and flag any ideas that can be combined.
+
+3. Make the opening worth hearing
+Give people a reason to lean in.
+Write three opening options for this deck using a question, a relatable scenario, and a surprising insight. Pick the strongest one for my audience and connect it to the final takeaway. Use only facts I’ve provided.
+
+4. Show it in a visual
+Find the slides where a screenshot, chart, or diagram would do more than bullets.
+Review the outline and pick three slides that would benefit from a visual. For each one, suggest a layout and describe exactly what the visual should show. Flag any data or assets I need to provide.
+
+5. Write the slides and speaker notes
+Put the essentials on screen and the details in your notes.
+Draft every slide using a takeaway headline and short, scannable text. Move explanations and examples into speaker notes. Keep the tone [tone] and stay within [length] minutes.
+
+6. Trim it and export it
+Turn the draft into a deck you can open.
+Review the deck for repeated points, crowded slides, and unsupported claims. Cut what I can say aloud, split any slide covering two ideas, and export the revised deck as a downloadable PowerPoint file (.pptx).
+
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
